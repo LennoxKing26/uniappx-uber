@@ -33,7 +33,8 @@ export const config = {
 	version: "1.0.0",
 	locale: "zh",
 	website: "https://cool-js.com",
-	showDarkButton: isMp() ? false : true,
+	// showDarkButton: isMp() ? false : true,
+	showDarkButton: false,
 	isCustomTabBar: true,
 	backTop: true,
 	wx: {

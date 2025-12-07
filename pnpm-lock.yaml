@@ -28,8 +28,8 @@ importers:
         specifier: ^1.1.7
         version: 1.1.7
       '@cool-vue/vite-plugin':
-        specifier: ^8.2.18
-        version: 8.2.18
+        specifier: ^8.2.19
+        version: 8.2.19
       '@dcloudio/types':
         specifier: ^3.4.16
         version: 3.4.16
@@ -88,8 +88,8 @@ packages:
     resolution: {integrity: sha512-zXjuydK6Rzfywr69bR9qnWueS09rqfuv4bbVKSntnHnApqpb6Dow7yOcR+CwzaCkSYJCnbM2DG2Wc0ZDQQe1oQ==}
     hasBin: true
 
-  '@cool-vue/vite-plugin@8.2.18':
-    resolution: {integrity: sha512-CEeYaPxV/5dPjSxf4pMaS9WAJF0+YhCjqnP9IGCxjaTxRRyWlf+2QpMpgG1JnVBcs6pkZXoyP0Os3ULf1O96Bw==}
+  '@cool-vue/vite-plugin@8.2.19':
+    resolution: {integrity: sha512-+/34yatJ8CbQHaMC2MkgFz1hLHyQtuuq0PsZhK3CyUzIEFvGe/ivCLzOP++MG6mHM+nXltaY7jYYH86rHAJN6Q==}
 
   '@dcloudio/types@3.4.16':
     resolution: {integrity: sha512-gJIr1OWtePTDDdjtp8Kh72S/ZGLunoSfHiUvRtXhBmAFNkDWuAKFO90hv62k3GYN/st04xUBQNtBfvhu/YHjww==}
@@ -1376,7 +1376,7 @@ snapshots:
     transitivePeerDependencies:
       - debug
 
-  '@cool-vue/vite-plugin@8.2.18':
+  '@cool-vue/vite-plugin@8.2.19':
     dependencies:
       '@vue/compiler-sfc': 3.5.17
       axios: 1.10.0

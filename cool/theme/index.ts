@@ -7,6 +7,10 @@ import { isNull } from "../utils";
 // 主题类型定义，仅支持 light 和 dark
 type Theme = "light" | "dark";
 
+// H5 / MP 本地存储 key
+const THEME_MODE_KEY = "APP_THEME_MODE"; // "light" | "dark"
+const THEME_AUTO_KEY = "APP_THEME_IS_AUTO"; // "1" | "0"
+
 // 是否为自动主题模式（跟随系统）
 export const isAuto = ref(true);
 
@@ -72,10 +76,10 @@ export function getConfig(key: string): string {
 /**
  * 获取当前主题
  * APP 下优先获取 appTheme，若为 auto 则跟随系统 osTheme
- * H5/小程序下优先获取 hostTheme，否则默认为 light
+ * H5/小程序下优先从本地存储恢复，其次 hostTheme，最后默认为 light
  */
 const getTheme = () => {
-	let value: string | null;
+	let value: string | null = null;
 
 	// #ifdef APP
 	const appInfo = uni.getAppBaseInfo();
@@ -89,13 +93,38 @@ const getTheme = () => {
 	// #endif
 
 	// #ifdef H5 || MP
-	const hostTheme = uni.getAppBaseInfo().hostTheme;
-	if (hostTheme) {
-		// 如果有 hostTheme，则使用 hostTheme
-		value = hostTheme;
+	// 1. 读取「是否自动」配置
+	const storedIsAuto = uni.getStorageSync(THEME_AUTO_KEY) as string | null;
+	const storedMode = uni.getStorageSync(THEME_MODE_KEY) as Theme | "";
+
+	const hostTheme = uni.getAppBaseInfo().hostTheme as Theme | undefined;
+
+	if (storedIsAuto === "1") {
+		// 跟随系统 / 宿主
+		isAuto.value = true;
+
+		// 有 hostTheme 优先用 hostTheme，否则 fall back 到存储的模式，否则 light
+		if (hostTheme === "light" || hostTheme === "dark") {
+			value = hostTheme;
+		} else if (storedMode === "light" || storedMode === "dark") {
+			value = storedMode;
+		} else {
+			value = "light";
+		}
 	} else {
-		// 默认使用 light 主题
-		value = "light";
+		// 非自动模式
+		isAuto.value = false;
+
+		if (storedMode === "light" || storedMode === "dark") {
+			// 用用户上次选择的
+			value = storedMode;
+		} else if (hostTheme === "light" || hostTheme === "dark") {
+			// 没有存储时，再用宿主主题
+			value = hostTheme;
+		} else {
+			// 最后兜底
+			value = "light";
+		}
 	}
 	// #endif
 
@@ -113,7 +142,7 @@ export const isDark = computed(() => {
 });
 
 /**
- * 切换自动主题模式（仅 APP 有效）
+ * 切换自动主题模式
  */
 export const setIsAuto = () => {
 	// #ifdef APP
@@ -129,6 +158,29 @@ export const setIsAuto = () => {
 		setTheme(theme.value);
 	}
 	// #endif
+
+	// #ifndef APP
+	isAuto.value = !isAuto.value;
+
+	if (isAuto.value) {
+		// 进入自动模式：跟随 hostTheme（或系统）
+		uni.setStorageSync(THEME_AUTO_KEY, "1");
+
+		const hostTheme = uni.getAppBaseInfo().hostTheme as Theme | undefined;
+		const next: Theme = hostTheme === "dark" ? "dark" : "light";
+
+		theme.value = next;
+		uni.setStorageSync(THEME_MODE_KEY, next);
+
+		// H5 手动更新 UI
+		// #ifdef H5
+		setH5();
+		// #endif
+	} else {
+		// 退出自动模式，只是标记 auto = false，不主动改当前主题
+		uni.setStorageSync(THEME_AUTO_KEY, "0");
+	}
+	// #endif
 };
 
 /**
@@ -139,7 +191,7 @@ export const setTheme = (value: Theme) => {
 	// 如果当前主题与目标主题一致，则不做处理
 	if (theme.value == value) return;
 
-	// 关闭自动主题
+	// 关闭自动主题（所有端统一）
 	isAuto.value = false;
 
 	// #ifdef APP
@@ -154,6 +206,9 @@ export const setTheme = (value: Theme) => {
 
 	// #ifndef APP
 	theme.value = value;
+	// 手动持久化，保持和 APP 一致的效果
+	uni.setStorageSync(THEME_MODE_KEY, value);
+	uni.setStorageSync(THEME_AUTO_KEY, "0");
 	// #endif
 
 	// #ifdef H5
@@ -233,21 +288,28 @@ export const initTheme = () => {
 	// #endif
 
 	// #ifdef MP
+	// 仅在自动模式下跟随宿主主题，避免打断手动模式
 	uni.onHostThemeChange((res) => {
-		setTheme(res.hostTheme);
+		if (isAuto.value) {
+			const next: Theme = res.hostTheme === "dark" ? "dark" : "light";
+			theme.value = next;
+			uni.setStorageSync(THEME_MODE_KEY, next);
+		}
 	});
 	// #endif
 
 	// #ifdef H5
-	// 监听父窗口发送的主题变化消息
-	// [BUG] uni.onHostThemeChange 打包会丢失
-	// uni.onHostThemeChange((res) => {
-	// 	setTheme(res.hostTheme);
-	// });
+	// 监听父窗口发送的主题变化消息，仅在自动模式下生效
 	window.addEventListener("message", (e) => {
-		if (e.data?.type == "theme-change") {
-			setTheme(e.data.isDark ? "dark" : "light");
+		if (e.data?.type === "theme-change" && isAuto.value) {
+			const next: Theme = e.data.isDark ? "dark" : "light";
+			theme.value = next;
+			uni.setStorageSync(THEME_MODE_KEY, next);
+			setH5();
 		}
 	});
+
+	// 首次进入时，同步一次 H5 UI 样式
+	setH5();
 	// #endif
 };

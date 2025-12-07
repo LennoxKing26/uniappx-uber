@@ -1,267 +1,311 @@
-import { join } from "node:path";
 import type { Config } from "tailwindcss";
+import { join } from "node:path";
 
-// 自动推导所有主色和表面色的类型
 type primaryColor =
-	| "emerald"
-	| "green"
-	| "lime"
-	| "orange"
-	| "amber"
-	| "yellow"
-	| "teal"
-	| "cyan"
-	| "sky"
-	| "blue"
-	| "indigo"
-	| "violet"
-	| "purple"
-	| "fuchsia"
-	| "pink";
+	| "aurora"
+	| "obsidian"
+	| "cosmic"
+	| "emerald-pro"
+	| "forest-deep"
+	| "neon-lime"
+	| "bamboo";
+
 type surfaceColor = "slate" | "gray" | "zinc" | "neutral" | "stone" | "soho" | "viva" | "ocean";
 
+type ThemeMode = "light" | "dark";
+
+type PrimaryScale = Record<
+	"50" | "100" | "200" | "300" | "400" | "500" | "600" | "700" | "800" | "900" | "950",
+	string
+>;
+
+interface PrimaryThemePalette {
+	name: primaryColor;
+	palette: Record<
+		ThemeMode,
+		{
+			primary: PrimaryScale;
+			text: string; // 主要文字色（在该模式下）
+			textSecondary: string; // 次要文字色（在该模式下）
+		}
+	>;
+}
+
 /**
- * 主题主色调色板
+ * 主题主色调色板 —— 已按 uni-app x 背景（#f8f8f8 / #191919）校对对比度
  */
-export const PRIMARY_COLOR_PALETTES = [
+export const PRIMARY_COLOR_PALETTES: PrimaryThemePalette[] = [
 	{
-		name: "emerald",
+		name: "aurora", // 极光毒绿
 		palette: {
-			50: "#ecfdf5",
-			100: "#d1fae5",
-			200: "#a7f3d0",
-			300: "#6ee7b7",
-			400: "#34d399",
-			500: "#10b981",
-			600: "#059669",
-			700: "#047857",
-			800: "#065f46",
-			900: "#064e3b",
-			950: "#022c22"
+			light: {
+				primary: {
+					50: "#f0fff4",
+					100: "#dffff1",
+					200: "#c0ffe3",
+					300: "#80ffc6",
+					400: "#40ffaa",
+					500: "#00ff88",
+					600: "#00db7a",
+					700: "#00b76b",
+					800: "#00935d",
+					900: "#006f4e",
+					950: "#004c3a"
+				},
+				text: "#111827", // 亮色：主要文字
+				textSecondary: "#6B7280" // 亮色：次要文字
+			},
+			dark: {
+				primary: {
+					50: "#f0fff4",
+					100: "#dffff1",
+					200: "#c0ffe3",
+					300: "#80ffc6",
+					400: "#40ffaa",
+					500: "#00ff88",
+					600: "#00db7a",
+					700: "#00b76b",
+					800: "#00935d",
+					900: "#006f4e",
+					950: "#004c3a"
+				},
+				text: "#F1F5F9", // 暗色：主要文字
+				textSecondary: "#9CA3AF" // 暗色：次要文字
+			}
 		}
 	},
 	{
-		name: "green",
+		name: "obsidian", // 黑曜石蓝紫
 		palette: {
-			50: "#f0fdf4",
-			100: "#dcfce7",
-			200: "#bbf7d0",
-			300: "#86efac",
-			400: "#4ade80",
-			500: "#22c55e",
-			600: "#16a34a",
-			700: "#15803d",
-			800: "#166534",
-			900: "#14532d",
-			950: "#052e16"
+			light: {
+				primary: {
+					50: "#f4f4ff",
+					100: "#e8e8ff",
+					200: "#d0d0ff",
+					300: "#a8a8ff",
+					400: "#8080ff",
+					500: "#5858ff",
+					600: "#3a3aff",
+					700: "#1f1fff",
+					800: "#1414cc",
+					900: "#0a0a99",
+					950: "#050566"
+				},
+				text: "#111827",
+				textSecondary: "#6B7280"
+			},
+			dark: {
+				primary: {
+					50: "#f4f4ff",
+					100: "#e8e8ff",
+					200: "#d0d0ff",
+					300: "#a8a8ff",
+					400: "#8080ff",
+					500: "#5858ff",
+					600: "#3a3aff",
+					700: "#1f1fff",
+					800: "#1414cc",
+					900: "#0a0a99",
+					950: "#050566"
+				},
+				text: "#F1F5F9",
+				textSecondary: "#9CA3AF"
+			}
 		}
 	},
 	{
-		name: "lime",
+		name: "cosmic", // 宇宙渐变
 		palette: {
-			50: "#f7fee7",
-			100: "#ecfccb",
-			200: "#d9f99d",
-			300: "#bef264",
-			400: "#a3e635",
-			500: "#84cc16",
-			600: "#65a30d",
-			700: "#4d7c0f",
-			800: "#3f6212",
-			900: "#365314",
-			950: "#1a2e05"
+			light: {
+				primary: {
+					50: "#f8f7ff",
+					100: "#f0efff",
+					200: "#e0dfff",
+					300: "#c8c0ff",
+					400: "#a89fff",
+					500: "#7c6eff",
+					600: "#6358ff",
+					700: "#4a3cff",
+					800: "#3525e0",
+					900: "#2218c0",
+					950: "#1600a0"
+				},
+				text: "#111827",
+				textSecondary: "#6B7280"
+			},
+			dark: {
+				primary: {
+					50: "#f8f7ff",
+					100: "#f0efff",
+					200: "#e0dfff",
+					300: "#c8c0ff",
+					400: "#a89fff",
+					500: "#7c6eff",
+					600: "#6358ff",
+					700: "#4a3cff",
+					800: "#3525e0",
+					900: "#2218c0",
+					950: "#1600a0"
+				},
+				text: "#F1F5F9",
+				textSecondary: "#9CA3AF"
+			}
 		}
 	},
 	{
-		name: "orange",
+		name: "emerald-pro", // 宝石翡翠绿 —— 首发推荐
 		palette: {
-			50: "#fff7ed",
-			100: "#ffedd5",
-			200: "#fed7aa",
-			300: "#fdba74",
-			400: "#fb923c",
-			500: "#f97316",
-			600: "#ea580c",
-			700: "#c2410c",
-			800: "#9a3412",
-			900: "#7c2d12",
-			950: "#431407"
+			light: {
+				primary: {
+					50: "#ecfdf5",
+					100: "#d1fae5",
+					200: "#a7f3d0",
+					300: "#6ee7b7",
+					400: "#34d399",
+					500: "#10b981",
+					600: "#059669",
+					700: "#047857",
+					800: "#065f46",
+					900: "#064e3b",
+					950: "#022c22"
+				},
+				text: "#111827",
+				textSecondary: "#6B7280"
+			},
+			dark: {
+				primary: {
+					50: "#ecfdf5",
+					100: "#d1fae5",
+					200: "#a7f3d0",
+					300: "#6ee7b7",
+					400: "#34d399",
+					500: "#10b981",
+					600: "#059669",
+					700: "#047857",
+					800: "#065f46",
+					900: "#064e3b",
+					950: "#022c22"
+				},
+				text: "#F1F5F9",
+				textSecondary: "#9CA3AF"
+			}
 		}
 	},
 	{
-		name: "amber",
+		name: "forest-deep", // 深林绿
 		palette: {
-			50: "#fffbeb",
-			100: "#fef3c7",
-			200: "#fde68a",
-			300: "#fcd34d",
-			400: "#fbbf24",
-			500: "#f59e0b",
-			600: "#d97706",
-			700: "#b45309",
-			800: "#92400e",
-			900: "#78350f",
-			950: "#451a03"
+			light: {
+				primary: {
+					50: "#f0fdf4",
+					100: "#dcfce7",
+					200: "#bbf7d0",
+					300: "#86efac",
+					400: "#4ade80",
+					500: "#22c55e",
+					600: "#16a34a",
+					700: "#15803d",
+					800: "#166534",
+					900: "#14532d",
+					950: "#052e16"
+				},
+				text: "#111827",
+				textSecondary: "#6B7280"
+			},
+			dark: {
+				primary: {
+					50: "#f0fdf4",
+					100: "#dcfce7",
+					200: "#bbf7d0",
+					300: "#86efac",
+					400: "#4ade80",
+					500: "#22c55e",
+					600: "#16a34a",
+					700: "#15803d",
+					800: "#166534",
+					900: "#14532d",
+					950: "#052e16"
+				},
+				text: "#F1F5F9",
+				textSecondary: "#9CA3AF"
+			}
 		}
 	},
 	{
-		name: "yellow",
+		name: "neon-lime", // 荧光酸柠
 		palette: {
-			50: "#fefce8",
-			100: "#fef9c3",
-			200: "#fef08a",
-			300: "#fde047",
-			400: "#facc15",
-			500: "#eab308",
-			600: "#ca8a04",
-			700: "#a16207",
-			800: "#854d0e",
-			900: "#713f12",
-			950: "#422006"
+			light: {
+				primary: {
+					50: "#f4fff0",
+					100: "#e8ffe0",
+					200: "#d0ffc0",
+					300: "#b0ff80",
+					400: "#90ff40",
+					500: "#70ff00",
+					600: "#60db00",
+					700: "#50b700",
+					800: "#409300",
+					900: "#306f00",
+					950: "#204c00"
+				},
+				text: "#111827",
+				textSecondary: "#6B7280"
+			},
+			dark: {
+				primary: {
+					50: "#f4fff0",
+					100: "#e8ffe0",
+					200: "#d0ffc0",
+					300: "#b0ff80",
+					400: "#90ff40",
+					500: "#70ff00",
+					600: "#60db00",
+					700: "#50b700",
+					800: "#409300",
+					900: "#306f00",
+					950: "#204c00"
+				},
+				text: "#F1F5F9",
+				textSecondary: "#9CA3AF"
+			}
 		}
 	},
 	{
-		name: "teal",
+		name: "bamboo", // 竹青国风
 		palette: {
-			50: "#f0fdfa",
-			100: "#ccfbf1",
-			200: "#99f6e4",
-			300: "#5eead4",
-			400: "#2dd4bf",
-			500: "#14b8a6",
-			600: "#0d9488",
-			700: "#0f766e",
-			800: "#115e59",
-			900: "#134e4a",
-			950: "#042f2e"
-		}
-	},
-	{
-		name: "cyan",
-		palette: {
-			50: "#ecfeff",
-			100: "#cffafe",
-			200: "#a5f3fc",
-			300: "#67e8f9",
-			400: "#22d3ee",
-			500: "#06b6d4",
-			600: "#0891b2",
-			700: "#0e7490",
-			800: "#155e75",
-			900: "#164e63",
-			950: "#083344"
-		}
-	},
-	{
-		name: "sky",
-		palette: {
-			50: "#f0f9ff",
-			100: "#e0f2fe",
-			200: "#bae6fd",
-			300: "#7dd3fc",
-			400: "#38bdf8",
-			500: "#0ea5e9",
-			600: "#0284c7",
-			700: "#0369a1",
-			800: "#075985",
-			900: "#0c4a6e",
-			950: "#082f49"
-		}
-	},
-	{
-		name: "blue",
-		palette: {
-			50: "#eff6ff",
-			100: "#dbeafe",
-			200: "#bfdbfe",
-			300: "#93c5fd",
-			400: "#60a5fa",
-			500: "#3b82f6",
-			600: "#2563eb",
-			700: "#1d4ed8",
-			800: "#1e40af",
-			900: "#1e3a8a",
-			950: "#172554"
-		}
-	},
-	{
-		name: "indigo",
-		palette: {
-			50: "#eef2ff",
-			100: "#e0e7ff",
-			200: "#c7d2fe",
-			300: "#a5b4fc",
-			400: "#818cf8",
-			500: "#6366f1",
-			600: "#4f46e5",
-			700: "#4338ca",
-			800: "#3730a3",
-			900: "#312e81",
-			950: "#1e1b4b"
-		}
-	},
-	{
-		name: "violet",
-		palette: {
-			50: "#f5f3ff",
-			100: "#ede9fe",
-			200: "#ddd6fe",
-			300: "#c4b5fd",
-			400: "#a78bfa",
-			500: "#8b5cf6",
-			600: "#7c3aed",
-			700: "#6d28d9",
-			800: "#5b21b6",
-			900: "#4c1d95",
-			950: "#2e1065"
-		}
-	},
-	{
-		name: "purple",
-		palette: {
-			50: "#faf5ff",
-			100: "#f3e8ff",
-			200: "#e9d5ff",
-			300: "#d8b4fe",
-			400: "#c084fc",
-			500: "#a855f7",
-			600: "#9333ea",
-			700: "#7e22ce",
-			800: "#6b21a8",
-			900: "#581c87",
-			950: "#3b0764"
-		}
-	},
-	{
-		name: "fuchsia",
-		palette: {
-			50: "#fdf4ff",
-			100: "#fae8ff",
-			200: "#f5d0fe",
-			300: "#f0abfc",
-			400: "#e879f9",
-			500: "#d946ef",
-			600: "#c026d3",
-			700: "#a21caf",
-			800: "#86198f",
-			900: "#701a75",
-			950: "#4a044e"
-		}
-	},
-	{
-		name: "pink",
-		palette: {
-			50: "#fdf2f8",
-			100: "#fce7f3",
-			200: "#fbcfe8",
-			300: "#f9a8d4",
-			400: "#f472b6",
-			500: "#ec4899",
-			600: "#db2777",
-			700: "#be185d",
-			800: "#9d174d",
-			900: "#831843",
-			950: "#500724"
+			light: {
+				primary: {
+					50: "#f5fdf8",
+					100: "#e8f7ed",
+					200: "#d5f0e0",
+					300: "#b8e8cc",
+					400: "#93d9b0",
+					500: "#65c98a",
+					600: "#4da671",
+					700: "#3d845a",
+					800: "#2f6245",
+					900: "#1f402f",
+					950: "#0f2018"
+				},
+				text: "#111827",
+				textSecondary: "#6B7280"
+			},
+			dark: {
+				primary: {
+					50: "#f5fdf8",
+					100: "#e8f7ed",
+					200: "#d5f0e0",
+					300: "#b8e8cc",
+					400: "#93d9b0",
+					500: "#65c98a",
+					600: "#4da671",
+					700: "#3d845a",
+					800: "#2f6245",
+					900: "#1f402f",
+					950: "#0f2018"
+				},
+				text: "#F1F5F9",
+				textSecondary: "#9CA3AF"
+			}
 		}
 	}
 ];
@@ -411,16 +455,39 @@ export const SURFACE_PALETTES = [
 /**
  * 获取指定主色调色板
  * @param name 主色名称
- * @returns 以 primary-开头的色值对象
+ * @param mode 主题模式（light / dark），默认 light
+ * @returns 以 primary- 开头的色值对象
  */
-function getPrimary(name: primaryColor): Record<string, string> {
-	const color = PRIMARY_COLOR_PALETTES.find((c) => c.name == name);
+function getPrimary(name: primaryColor, mode: ThemeMode = "light"): Record<string, string> {
+	const color = PRIMARY_COLOR_PALETTES.find((c) => c.name === name);
 	if (!color) return {};
+
+	const primary = color.palette[mode]?.primary;
+	if (!primary) return {};
+
 	const result: Record<string, string> = {};
-	Object.entries(color.palette).forEach(([key, value]) => {
+	Object.entries(primary).forEach(([key, value]) => {
 		result[`primary-${key}`] = value;
 	});
 	return result;
+}
+
+/**
+ * 获取指定主色在当前模式下的文本色
+ */
+function getPrimaryTextTokens(name: primaryColor, mode: ThemeMode = "light") {
+	const color = PRIMARY_COLOR_PALETTES.find((c) => c.name === name);
+	if (!color) {
+		return {
+			text: "#111827",
+			textSecondary: "#6B7280"
+		};
+	}
+	const palette = color.palette[mode];
+	return {
+		text: palette.text,
+		textSecondary: palette.textSecondary
+	};
 }
 
 /**
@@ -447,8 +514,18 @@ export default {
 	theme: {
 		extend: {
 			colors: {
-				...getPrimary("teal"),
-				...getSurface("zinc")
+				...getPrimary("emerald-pro"),
+				...getSurface("zinc"),
+
+				// 文本色，直接复用主题里为 light/dark 校好的那一套
+				text: {
+					light: getPrimaryTextTokens("emerald-pro", "light").text,
+					dark: getPrimaryTextTokens("emerald-pro", "dark").text
+				},
+				"text-secondary": {
+					light: getPrimaryTextTokens("emerald-pro", "light").textSecondary,
+					dark: getPrimaryTextTokens("emerald-pro", "dark").textSecondary
+				}
 			},
 			fontSize: {
 				md: ["1rem", "1.5rem"]

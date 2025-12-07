@@ -1,31 +1,267 @@
 [
   [
+    "首页",
+    "Accueil"
+  ],
+  [
+    "我的",
+    "Mon"
+  ],
+  [
+    "LoadMore 加载更多",
+    "Charger plus"
+  ],
+  [
+    "RollingNumber 数字滚动",
+    "Nombre roulant"
+  ],
+  [
+    "ActionSheet 操作菜单",
+    "Feuille d'action"
+  ],
+  [
+    "Popup 弹窗",
+    "Popup"
+  ],
+  [
+    "Confirm 确认框",
+    "Confirmation"
+  ],
+  [
+    "Toast 提示框",
+    "Toast"
+  ],
+  [
+    "QRCode 二维码",
+    "Code QR"
+  ],
+  [
+    "Sign 签名",
+    "Signature"
+  ],
+  [
+    "Watermark 水印",
+    "Marque d'eau"
+  ],
+  [
+    "DayUts 日期",
+    "Date"
+  ],
+  [
+    "Vibrate 震动",
+    "Vibration"
+  ],
+  [
+    "Cropper 图片裁剪",
+    "Cropper d'image"
+  ],
+  [
+    "Canvas 画布",
+    "Canevas"
+  ],
+  [
+    "SVG 图标",
+    "Icône SVG"
+  ],
+  [
+    "SlideVerify 滑动验证",
+    "Vérification par glissement"
+  ],
+  [
     "Animation 动画",
     "Animation"
   ],
   [
+    "Router 路由",
+    "Routeur"
+  ],
+  [
+    "Share 分享",
+    "Partage"
+  ],
+  [
     "编辑地址",
-    "Adresse d'édition"
+    "Modifier l'adresse"
   ],
   [
     "cool-unix",
     "cool-unix"
   ],
   [
-    "首页",
-    "Page d'accueil"
+    "横向滚动",
+    "Défilement horizontal"
   ],
   [
-    "我的",
-    "Moi"
+    "纵向滚动",
+    "Défilement vertical"
+  ],
+  [
+    "快一点",
+    "Plus vite"
+  ],
+  [
+    "暂停",
+    "Pause"
+  ],
+  [
+    "内容靠左",
+    "Contenu à gauche"
+  ],
+  [
+    "QQ",
+    "QQ"
+  ],
+  [
+    "带箭头",
+    "Avec flèche"
+  ],
+  [
+    "余额",
+    "Solde"
+  ],
+  [
+    "带图片",
+    "Avec image"
+  ],
+  [
+    "神仙都没用",
+    "Pas même les dieux peuvent aider"
+  ],
+  [
+    "折叠",
+    "Fermeture"
+  ],
+  [
+    "可滑动",
+    "Déplaçable"
+  ],
+  [
+    "左滑编辑",
+    "Glisser vers la gauche pour éditer"
+  ],
+  [
+    "编辑",
+    "Éditer"
+  ],
+  [
+    "右滑删除",
+    "Glisser vers la droite pour supprimer"
+  ],
+  [
+    "账号",
+    "Compte"
+  ],
+  [
+    "列表",
+    "Liste"
+  ],
+  [
+    "我的订单",
+    "Mes commandes"
+  ],
+  [
+    "我的收藏",
+    "Mes favoris"
+  ],
+  [
+    "筛选",
+    "Filtrer"
+  ],
+  [
+    "邮箱",
+    "Boîte aux lettres"
+  ],
+  [
+    "请输入邮箱地址",
+    "Veuillez entrer votre adresse e-mail"
+  ],
+  [
+    "动态验证",
+    "Authentification dynamique"
+  ],
+  [
+    "联系人",
+    "Contact"
+  ],
+  [
+    "添加联系人",
+    "Ajouter un contact"
+  ],
+  [
+    "身高",
+    "Taille"
+  ],
+  [
+    "体重",
+    "Poids"
+  ],
+  [
+    "标签",
+    "Étiquette"
+  ],
+  [
+    "所在地区",
+    "Région"
+  ],
+  [
+    "出生年月",
+    "Date de naissance"
+  ],
+  [
+    "个人简介",
+    "Présentation personnelle"
+  ],
+  [
+    "请输入个人简介",
+    "Veuillez entrer votre présentation personnelle"
+  ],
+  [
+    "公开状态",
+    "Statut de publication"
+  ],
+  [
+    "重置",
+    "Réinitialiser"
+  ],
+  [
+    "提交",
+    "Soumettre"
+  ],
+  [
+    "未知",
+    "Inconnu"
+  ],
+  [
+    "篮球",
+    "Basketball"
+  ],
+  [
+    "足球",
+    "Football"
+  ],
+  [
+    "羽毛球",
+    "Badminton"
+  ],
+  [
+    "乒乓球",
+    "Ping-pong"
+  ],
+  [
+    "邀请好友",
+    "Inviter des amis"
+  ],
+  [
+    "设置",
+    "Paramètres"
   ],
   [
     "开发中，敬请期待",
-    "En développement, veuillez patienter"
+    "En développement, merci de patienter"
   ],
   [
-    "基础组件",
-    "Composants de base"
+    "主要按钮",
+    "Bouton principal"
   ],
   [
     "文本",
@@ -40,68 +276,308 @@
     "Image"
   ],
   [
-    "图标",
-    "Icône"
+    "圆形",
+    "Rond"
   ],
   [
-    "标签",
-    "Étiquette"
+    "组合",
+    "Groupe"
   ],
   [
-    "表单组件",
-    "Composants de formulaire"
+    "基础用法",
+    "Utilisation de base"
   ],
   [
-    "表单验证",
-    "Validation de formulaire"
+    "自定义",
+    "Personnalisation"
   ],
   [
-    "输入框",
-    "Zone de texte"
+    "加快滚动速度",
+    "Accélérer la vitesse de défilement"
   ],
   [
-    "文本域",
-    "Champ de texte"
+    "显示小数位数",
+    "Nombre de chiffres après la virgule"
   ],
   [
-    "计数器",
-    "Compteur"
+    "自定义样式",
+    "Style personnalisé"
   ],
   [
-    "口令输入",
-    "Entrée de mot de passe"
+    "自定义颜色",
+    "Couleur personnalisée"
   ],
   [
-    "键盘",
-    "Clavier"
+    "自定义宽度",
+    "Largeur personnalisée"
   ],
   [
-    "单选框",
-    "Case à cocher"
+    "不显示文本",
+    "Masquer le texte"
   ],
   [
-    "多选框",
-    "Cases à cocher multiples"
+    "改个颜色",
+    "Changer de couleur"
   ],
   [
-    "开关",
-    "Commutateur"
+    "显示文本",
+    "Afficher le texte"
   ],
   [
-    "评分",
-    "Évaluation"
+    "快一些",
+    "Plus vite"
   ],
   [
-    "滑块",
-    "Curseur"
+    "毛笔效果",
+    "Effet de pinceau"
   ],
   [
-    "选择器",
-    "Sélecteur"
+    "分享文本",
+    "Partager du texte"
+  ],
+  [
+    "分享图片",
+    "Partager une image"
+  ],
+  [
+    "分享文件",
+    "Partager un fichier"
+  ],
+  [
+    "分享链接",
+    "Partager un lien"
+  ],
+  [
+    "添加LOGO",
+    "Ajouter un logo"
+  ],
+  [
+    "圆角定位点",
+    "Points d'ancrage arrondis"
+  ],
+  [
+    "内间距",
+    "Espace intérieur"
+  ],
+  [
+    "导出图片",
+    "Exporter une image"
+  ],
+  [
+    "矩形",
+    "Rectangle"
+  ],
+  [
+    "点",
+    "Point"
+  ],
+  [
+    "线性",
+    "Ligne"
+  ],
+  [
+    "小方格",
+    "Petits carrés"
+  ],
+  [
+    "格式化",
+    "Formatage"
+  ],
+  [
+    "添加",
+    "Ajouter"
+  ],
+  [
+    "减去",
+    "Soustraire"
+  ],
+  [
+    "获取某个单位的开始时间",
+    "Obtenir le début d'une unité de temps"
+  ],
+  [
+    "获取某个单位的结束时间",
+    "Obtenir la fin d'une unité de temps"
+  ],
+  [
+    "是否同一天",
+    "Être le même jour"
+  ],
+  [
+    "是否早于",
+    "Être antérieur à"
+  ],
+  [
+    "水印宽度",
+    "Largeur de filigrane"
+  ],
+  [
+    "水印高度",
+    "Hauteur de filigrane"
+  ],
+  [
+    "水平间距",
+    "Espacement horizontal"
+  ],
+  [
+    "垂直间距",
+    "Espacement vertical"
+  ],
+  [
+    "字体粗细",
+    "Gras de police"
+  ],
+  [
+    "图片保护",
+    "Protection d'image"
+  ],
+  [
+    "正常",
+    "Normal"
+  ],
+  [
+    "加粗",
+    "Gras"
+  ],
+  [
+    "点击触发",
+    "Démarrage par clic"
+  ],
+  [
+    "不同大小",
+    "Tailles différentes"
+  ],
+  [
+    "不同颜色",
+    "Couleurs différentes"
+  ],
+  [
+    "使用base64",
+    "Utilisation de base64"
+  ],
+  [
+    "没有错误提示",
+    "Aucune indication d'erreur"
+  ],
+  [
+    "转动图片",
+    "Rotation de l'image"
+  ],
+  [
+    "验证通过",
+    "Validation réussie"
+  ],
+  [
+    "验证失败",
+    "Validation échouée"
+  ],
+  [
+    "操作",
+    "Opération"
+  ],
+  [
+    "清空",
+    "Effacer"
+  ],
+  [
+    "预览",
+    "Aperçu"
+  ],
+  [
+    "设置高度",
+    "Définir la hauteur"
+  ],
+  [
+    "Footer 底部视图",
+    "Pied de page"
+  ],
+  [
+    "List 列表",
+    "Liste"
+  ],
+  [
+    "ListView 列表视图",
+    "Vue de liste"
+  ],
+  [
+    "ListViewRefresh 列表刷新",
+    "Actualisation de la liste"
+  ],
+  [
+    "Waterfall 瀑布流",
+    "Moulin à eau"
+  ],
+  [
+    "Banner 轮播图",
+    "Bannière"
+  ],
+  [
+    "Marquee 跑马灯",
+    "Lumière de course"
+  ],
+  [
+    "Pagination 分页",
+    "Pagination"
+  ],
+  [
+    "Timeline 时间轴",
+    "Feuille de temps"
+  ],
+  [
+    "Avatar 头像",
+    "Avatar"
+  ],
+  [
+    "ReadMore 查看更多",
+    "Voir plus"
+  ],
+  [
+    "Draggable 拖拽",
+    "Déplaçable"
+  ],
+  [
+    "FilterBar 筛选栏",
+    "Barre de filtrage"
+  ],
+  [
+    "Tree 树形结构",
+    "Structure arborescente"
+  ],
+  [
+    "Badge 角标",
+    "Badge"
+  ],
+  [
+    "NoticeBar 通知栏",
+    "Barre de notification"
+  ],
+  [
+    "Countdown 倒计时",
+    "Compte à rebours"
+  ],
+  [
+    "Progress 进度条",
+    "Barre de progression"
+  ],
+  [
+    "ProgressCircle 圆形进度条",
+    "Boucle de progression circulaire"
+  ],
+  [
+    "Skeleton 骨架图",
+    "Schéma en squelette"
+  ],
+  [
+    "语言合成",
+    "Synthese vocale"
+  ],
+  [
+    "语音识别",
+    "Reconnaissance vocale"
   ],
   [
     "其他",
-    "Autre"
+    "Autres"
   ],
   [
     "文件管理",
@@ -109,7 +585,7 @@
   ],
   [
     "该模板正在开发中",
-    "Ce modèle est en cours de développement"
+    "Ce modèle est en développement"
   ],
   [
     "未登录",
@@ -172,1692 +648,20 @@
     "Historique"
   ],
   [
-    "邀请好友",
-    "Inviter des amis"
-  ],
-  [
-    "设置",
-    "Paramètres"
-  ],
-  [
-    "转动图片",
-    "Tourner l'image"
-  ],
-  [
-    "验证通过",
-    "Validation réussie"
-  ],
-  [
-    "验证失败",
-    "Validation échouée"
-  ],
-  [
-    "操作",
-    "Opération"
-  ],
-  [
-    "清空",
-    "Vider"
-  ],
-  [
-    "预览",
-    "Aperçu"
-  ],
-  [
-    "设置高度",
-    "Définir la hauteur"
-  ],
-  [
-    "毛笔效果",
-    "Effet de pinceau"
-  ],
-  [
-    "添加LOGO",
-    "Ajouter un logo"
-  ],
-  [
-    "圆角定位点",
-    "Point d'ancrage arrondi"
-  ],
-  [
-    "内间距",
-    "Espacement intérieur"
-  ],
-  [
-    "导出图片",
-    "Exporter l'image"
-  ],
-  [
-    "矩形",
-    "Rectangle"
-  ],
-  [
-    "点",
-    "Point"
-  ],
-  [
-    "线性",
-    "Linéaire"
-  ],
-  [
-    "小方格",
-    "Petits carrés"
-  ],
-  [
-    "格式化",
-    "Formatage"
-  ],
-  [
-    "添加",
-    "Ajouter"
-  ],
-  [
-    "减去",
-    "Soustraire"
-  ],
-  [
-    "获取某个单位的开始时间",
-    "Obtenir l'heure de début d'une unité"
-  ],
-  [
-    "跑马灯",
-    "Feux de circulation"
-  ],
-  [
-    "分页",
-    "Pagination"
-  ],
-  [
-    "时间轴",
-    "Axe temporel"
-  ],
-  [
-    "拖拽",
-    "Drag and drop"
-  ],
-  [
-    "筛选栏",
-    "Barre de filtrage"
-  ],
-  [
-    "树形结构",
-    "Structure arborescente"
-  ],
-  [
-    "状态组件",
-    "Composant d'état"
-  ],
-  [
-    "角标",
-    "Badge"
-  ],
-  [
-    "通知栏",
-    "Barre de notification"
-  ],
-  [
-    "倒计时",
-    "Compte à rebours"
-  ],
-  [
-    "数字滚动",
-    "Rotation numérique"
-  ],
-  [
-    "进度条",
-    "Barre de progression"
-  ],
-  [
-    "圆形进度条",
-    "Barre de progression circulaire"
-  ],
-  [
-    "骨架图",
-    "Schéma d'ossature"
-  ],
-  [
-    "加载更多",
-    "Charger plus"
-  ],
-  [
-    "反馈组件",
-    "Composant de retour"
-  ],
-  [
-    "操作菜单",
-    "Menu d'opérations"
-  ],
-  [
-    "弹窗",
-    "Pop-up"
-  ],
-  [
-    "确认框",
-    "Boîte de confirmation"
-  ],
-  [
-    "提示框",
-    "Boîte de message"
-  ],
-  [
-    "签名",
-    "Signature"
-  ],
-  [
-    "图片裁剪",
-    "Redimensionnement d'image"
-  ],
-  [
-    "Canvas",
-    "Canvas"
-  ],
-  [
-    "富文本",
-    "Texte riche"
-  ],
-  [
-    "该功能正在开发中",
-    "Cette fonction est en cours de développement"
-  ],
-  [
-    "圆形",
-    "Cercle"
-  ],
-  [
-    "组合",
-    "Groupe"
-  ],
-  [
-    "基础用法",
-    "Utilisation de base"
-  ],
-  [
-    "自定义",
-    "Personnalisé"
-  ],
-  [
-    "加快滚动速度",
-    "Accélérer la vitesse de défilement"
-  ],
-  [
-    "显示小数位数",
-    "Nombre de décimales affichées"
-  ],
-  [
-    "自定义样式",
-    "Style personnalisé"
-  ],
-  [
-    "自定义颜色",
-    "Couleur personnalisée"
-  ],
-  [
-    "自定义宽度",
-    "Largeur personnalisée"
-  ],
-  [
-    "不显示文本",
-    "Ne pas afficher le texte"
-  ],
-  [
-    "改个颜色",
-    "Changer de couleur"
-  ],
-  [
-    "显示文本",
-    "Afficher le texte"
-  ],
-  [
-    "快一些",
-    "Plus rapide"
-  ],
-  [
-    "带图标",
-    "Avec icône"
-  ],
-  [
-    "设置速度",
-    "Réglage de la vitesse"
-  ],
-  [
-    "充值1000元",
-    "Recharger 1000 yuans"
-  ],
-  [
-    "完成首笔交易",
-    "Compléter la première transaction"
-  ],
-  [
-    "优选灵活配置混合A",
-    "Mixte A de configuration flexible privilégiée"
-  ],
-  [
-    "1000元起",
-    "À partir de 1000 yuans"
-  ],
-  [
-    "禁用切换按钮",
-    "Désactiver le bouton de basculement"
-  ],
-  [
-    "自定义高度",
-    "Hauteur personnalisée"
-  ],
-  [
-    "多页数",
-    "Plusieurs pages"
-  ],
-  [
-    "上一页",
-    "Page précédente"
-  ],
-  [
-    "下一页",
-    "Page suivante"
-  ],
-  [
-    "横向滚动",
-    "Défilement horizontal"
-  ],
-  [
-    "纵向滚动",
-    "Défilement vertical"
-  ],
-  [
-    "快一点",
-    "Plus vite"
-  ],
-  [
-    "暂停",
-    "Pause"
-  ],
-  [
-    "内容靠左",
-    "Contenu à gauche"
-  ],
-  [
-    "QQ",
-    "QQ"
-  ],
-  [
-    "带箭头",
-    "Avec flèche"
-  ],
-  [
-    "余额",
-    "Solde"
-  ],
-  [
-    "带图片",
-    "Avec image"
-  ],
-  [
-    "神仙都没用",
-    "Même les dieux ne peuvent rien faire"
-  ],
-  [
-    "折叠",
-    "Détacher"
-  ],
-  [
-    "关于{name}",
-    "À propos de {name}"
-  ],
-  [
-    "联系客服",
-    "Contacter le service client"
-  ],
-  [
-    "退出登录",
-    "Se déconnecter"
-  ],
-  [
-    "确定退出登录吗？",
-    "Êtes-vous sûr de vouloir vous déconnecter?"
-  ],
-  [
-    "深色模式",
-    "Mode foncé"
-  ],
-  [
-    "多语言",
-    "Plusieurs langues"
-  ],
-  [
-    "字体大小",
-    "Taille de police"
-  ],
-  [
-    "访问官网",
-    "Accéder au site web officiel"
-  ],
-  [
-    "商城",
-    "Magasin"
-  ],
-  [
-    "商品分类",
-    "Catégies de produits"
-  ],
-  [
-    "商品详情",
-    "Détails des produits"
-  ],
-  [
-    "商品列表、筛选",
-    "Liste et filtrage des produits"
-  ],
-  [
-    "购物车",
-    "Panier"
-  ],
-  [
-    "订单列表、详情",
-    "Liste et détails des commandes"
-  ],
-  [
-    "收货地址",
-    "Adresse de livraison"
-  ],
-  [
-    "聊天",
-    "Chat"
-  ],
-  [
-    "对话列表、历史记录",
-    "Liste et historique des conversations"
-  ],
-  [
-    "流式回复",
-    "Réponse en flux"
-  ],
-  [
-    "语言合成",
-    "Synthese vocale"
-  ],
-  [
-    "语音识别",
-    "Reconnaissance vocale"
-  ],
-  [
-    "密码输入",
-    "Entrée de mot de passe"
-  ],
-  [
-    "可清除",
-    "可清除"
-  ],
-  [
-    "左右插槽",
-    "Emplacements gauche et droit"
-  ],
-  [
-    "左图标",
-    "Icône gauche"
-  ],
-  [
-    "右图标",
-    "Icône droite"
-  ],
-  [
-    "自动聚焦",
-    "Focus automatique"
-  ],
-  [
-    "长度为6",
-    "Longueur de 6"
-  ],
-  [
-    "步进为10",
-    "Pas de 10"
-  ],
-  [
-    "最小为10",
-    "Minimum de 10"
-  ],
-  [
-    "最大为50",
-    "Maximum de 50"
-  ],
-  [
-    "可以小数",
-    "Avec décimales"
-  ],
-  [
-    "可以输入",
-    "Peut être entré"
-  ],
-  [
-    "用户名",
-    "Nom d'utilisateur"
-  ],
-  [
-    "请输入用户名",
-    "Veuillez entrer votre nom d'utilisateur"
-  ],
-  [
-    "邮箱",
-    "Courriel"
-  ],
-  [
-    "请输入邮箱地址",
-    "Veuillez entrer votre adresse de courriel"
-  ],
-  [
-    "动态验证",
-    "Validation dynamique"
-  ],
-  [
-    "联系人",
-    "Contact"
-  ],
-  [
-    "添加联系人",
-    "Ajouter un contact"
-  ],
-  [
-    "身高",
-    "Taille"
-  ],
-  [
-    "已阅读并同意",
-    "Lu et accepté"
-  ],
-  [
-    "用户协议",
-    "Conditions d'utilisation"
-  ],
-  [
-    "隐私政策",
-    "Politique de confidentialité"
-  ],
-  [
-    "请先阅读并同意《用户协议》和《隐私政策》",
-    "Veuillez lire et accepter les Conditions d'utilisation et la Politique de confidentialité avant de continuer"
-  ],
-  [
-    "我的昵称",
-    "Mon pseudo"
-  ],
-  [
-    "简介",
-    "Présentation"
-  ],
-  [
-    "介绍一下自己",
-    "Décris-toi"
-  ],
-  [
-    "性别",
-    "Genre"
-  ],
-  [
-    "编辑性别",
-    "Modifier le genre"
-  ],
-  [
-    "生日",
-    "Date de naissance"
-  ],
-  [
-    "选择生日",
-    "Choisir la date de naissance"
-  ],
-  [
-    "地区",
-    "Région"
-  ],
-  [
-    "选择所在的地区",
-    "Choisir la région"
-  ],
-  [
-    "选择性别",
-    "Choisir le genre"
-  ],
-  [
-    "保密",
-    "Confidentiel"
-  ],
-  [
-    "男",
-    "Homme"
-  ],
-  [
-    "女",
-    "Femme"
-  ],
-  [
-    "性别设置成功",
-    "Configuration du genre réussie"
-  ],
-  [
-    "生日设置成功",
-    "Configuration de la date de naissance réussie"
-  ],
-  [
-    "地区设置成功",
-    "Configuration de la région réussie"
-  ],
-  [
-    "Flex 弹性布局",
-    "Flex disposition élastique"
-  ],
-  [
-    "Tabs 标签页",
-    "Onglets"
-  ],
-  [
-    "Collapse 折叠面板",
-    "Panneau rabattable"
-  ],
-  [
-    "Sticky 吸顶",
-    "Collant"
-  ],
-  [
-    "TopBar 导航栏",
-    "Barre de navigation"
-  ],
-  [
-    "FloatView 悬浮视图",
-    "Vue flottante"
-  ],
-  [
-    "Footer 底部视图",
-    "Pied de page"
-  ],
-  [
-    "List 列表",
-    "Liste"
-  ],
-  [
-    "ListView 列表视图",
-    "Vue de liste"
-  ],
-  [
-    "ListViewRefresh 列表刷新",
-    "Actualisation de la vue de liste"
-  ],
-  [
-    "Waterfall 瀑布流",
-    "Moulin à eau"
-  ],
-  [
-    "Banner 轮播图",
-    "Bannière"
-  ],
-  [
-    "Marquee 跑马灯",
-    "Lumière de course"
-  ],
-  [
-    "Pagination 分页",
-    "Pagination"
-  ],
-  [
-    "Timeline 时间轴",
-    "Axe temporel"
-  ],
-  [
-    "Avatar 头像",
-    "Avatar"
-  ],
-  [
-    "ReadMore 查看更多",
-    "Voir plus"
-  ],
-  [
-    "Draggable 拖拽",
-    "Draguable"
-  ],
-  [
-    "FilterBar 筛选栏",
-    "Barre de filtrage"
-  ],
-  [
-    "Tree 树形结构",
-    "Structure arborescente"
-  ],
-  [
-    "左间隔",
-    "Intervalle gauche"
-  ],
-  [
-    "右移动",
-    "Décalage droit"
-  ],
-  [
-    "左移动",
-    "Décalage gauche"
-  ],
-  [
-    "多个数据",
-    "Plusieurs données"
-  ],
-  [
-    "点击收起",
-    "Cliquez pour réduire"
-  ],
-  [
-    "点击展开",
-    "Cliquez pour déplier"
-  ],
-  [
-    "ref 方式调用",
-    "Appel par la méthode ref"
-  ],
-  [
-    "自定义图标、文字、大小",
-    "Icône personnalisée, texte, taille"
-  ],
-  [
-    "上传证件照",
-    "Téléchargez une photo d'identité"
-  ],
-  [
-    "多选",
-    "Sélection multiple"
-  ],
-  [
-    "限制 3 个",
-    "Limité à 3"
-  ],
-  [
-    "边框",
-    "Cadre"
-  ],
-  [
-    "显示字数",
-    "Nombre de caractères affichés"
-  ],
-  [
-    "自动增高",
-    "Augmentation automatique"
-  ],
-  [
-    "其他颜色",
-    "Couleur autre"
-  ],
-  [
-    "大一点",
-    "Plus grand"
-  ],
-  [
-    "正方形",
-    "Carré"
-  ],
-  [
-    "范围选择",
-    "Sélection de plage"
-  ],
-  [
-    "显示值",
-    "Valeur affichée"
-  ],
-  [
-    "步长10",
-    "Pas de 10"
-  ],
-  [
-    "显示星期",
-    "Afficher la semaine"
-  ],
-  [
-    "显示其他月份",
-    "Afficher les autres mois"
-  ],
-  [
-    "不同位置",
-    "Différentes positions"
-  ],
-  [
-    "顶部",
-    "Haut"
-  ],
-  [
-    "中间",
-    "Milieu"
-  ],
-  [
-    "底部",
-    "Bas"
-  ],
-  [
-    "不同类型",
-    "Différents types"
-  ],
-  [
-    "成功",
-    "Succès"
-  ],
-  [
-    "失败",
-    "Erreur"
-  ],
-  [
-    "警告",
-    "Avertissement"
-  ],
-  [
-    "问题",
-    "Problème"
-  ],
-  [
-    "停止",
-    "Arrêter"
-  ],
-  [
-    "自定义图标",
-    "Icône personnalisée"
-  ],
-  [
-    "只存在一个",
-    "Il n'y a qu'un seul"
-  ],
-  [
-    "不同位置提示",
-    "Avertissement de position différente"
-  ],
-  [
-    "不同类型提示",
-    "Avertissement de type différent"
-  ],
-  [
-    "带图标提示",
-    "Avertissement avec icône"
-  ],
-  [
-    "移除其他已存在的提示",
-    "Supprimer les autres avertissements existants"
-  ],
-  [
-    "打开弹窗",
-    "Ouvrir une fenêtre modale"
-  ],
-  [
-    "设置宽度 80%",
-    "Définir la largeur à 80%"
-  ],
-  [
-    "日期选择器",
-    "Sélecteur de date"
-  ],
-  [
-    "时间选择器",
-    "Sélecteur d'heure"
-  ],
-  [
-    "级联选择器",
-    "Sélecteur en cascade"
-  ],
-  [
-    "文件上传",
-    "Téléchargement de fichiers"
-  ],
-  [
-    "日历",
-    "Calendrier"
-  ],
-  [
-    "布局组件",
-    "Composant de mise en page"
-  ],
-  [
-    "弹性布局",
-    "Mise en page flexible"
-  ],
-  [
-    "标签页",
-    "Onglets"
-  ],
-  [
-    "折叠面板",
-    "Panneau pliable"
-  ],
-  [
-    "吸顶",
-    "Fixation au sommet"
-  ],
-  [
-    "导航栏",
-    "Barre de navigation"
-  ],
-  [
-    "底部视图",
-    "Vue de bas"
-  ],
-  [
-    "悬浮视图",
-    "Vue flottante"
-  ],
-  [
-    "数据展示",
-    "Affichage de données"
-  ],
-  [
-    "查看更多",
-    "Voir plus"
-  ],
-  [
-    "列表",
-    "Liste"
-  ],
-  [
-    "列表视图",
-    "Vue de liste"
-  ],
-  [
-    "列表刷新",
-    "Rafraîchissement de liste"
-  ],
-  [
-    "瀑布流",
-    "Mouvement de défilement"
-  ],
-  [
-    "轮播图",
-    "Diaporama"
-  ],
-  [
-    "设置大小",
-    "Réglage de la taille"
-  ],
-  [
-    "集成 iconfont 与 remixicon 图标库，展示部分示例",
-    "Intégration des bibliothèques d'icônes iconfont et remixicon, présentation de quelques exemples"
-  ],
-  [
-    "iconfont",
-    "iconfont"
-  ],
-  [
-    "remixicon",
-    "remixicon"
-  ],
-  [
-    "复制成功",
-    "Copie réussie"
-  ],
-  [
-    "普通",
-    "Ordinaire"
-  ],
-  [
-    "浅色",
-    "Clair"
-  ],
-  [
-    "深色",
-    "Foncé"
-  ],
-  [
-    "只显示图标",
-    "Afficher seulement les icônes"
-  ],
-  [
-    "文本模式",
-    "Mode texte"
-  ],
-  [
-    "带边框",
-    "Avec bordure"
-  ],
-  [
-    "圆角按钮",
-    "Bouton arrondi"
-  ],
-  [
-    "带左侧图标",
-    "Avec icône à gauche"
-  ],
-  [
-    "小",
-    "Petit"
-  ],
-  [
-    "默认",
-    "Par défaut"
-  ],
-  [
-    "大",
-    "Grand"
-  ],
-  [
-    "无权限",
-    "Pas autorisé"
-  ],
-  [
-    "服务异常",
-    "Exception de service"
-  ],
-  [
-    "请在微信浏览器中打开",
-    "Veuillez ouvrir dans le navigateur WeChat"
-  ],
-  [
-    "已取消支付",
-    "Paiement annulé"
-  ],
-  [
-    "垂直方向",
-    "Verticalement"
-  ],
-  [
-    "3秒后加载完成",
-    "Chargement terminé après 3 secondes"
-  ],
-  [
-    "隐藏为 00 的值",
-    "Masquer la valeur de 00"
-  ],
-  [
-    "指定天数",
-    "Nombre de jours spécifié"
-  ],
-  [
-    "自定义模板",
-    "Modèle personnalisé"
-  ],
-  [
-    "指定小时",
-    "Heure spécifiée"
-  ],
-  [
-    "指定分钟",
-    "Minute spécifiée"
-  ],
-  [
-    "指定秒",
-    "Seconde spécifiée"
-  ],
-  [
-    "完成后提示",
-    "Message de notification après l'achèvement"
-  ],
-  [
-    "3秒后开始倒计时",
-    "Compte à rebours démarré après 3 secondes"
-  ],
-  [
-    "结合按钮",
-    "Combinaison avec un bouton"
-  ],
-  [
-    "购买",
-    "Achat"
-  ],
-  [
-    "消息",
-    "Message"
-  ],
-  [
-    "结合图片",
-    "Combinaison avec une image"
-  ],
-  [
-    "结合图标",
-    "Combinaison avec une icône"
-  ],
-  [
-    "点击触发",
-    "Démarrage déclenché par un clic"
-  ],
-  [
-    "不同大小",
-    "Tailles différentes"
-  ],
-  [
-    "不同颜色",
-    "Couleurs différentes"
-  ],
-  [
-    "使用base64",
-    "Utilisation de base64"
-  ],
-  [
-    "没有错误提示",
-    "Aucune indication d'erreur"
-  ],
-  [
-    "多行省略号",
-    "Points de suspension multi-lignes"
-  ],
-  [
-    "金额",
-    "Montant"
-  ],
-  [
-    "手机号脱敏",
-    "Masquage du numéro de téléphone mobile"
-  ],
-  [
-    "姓名脱敏",
-    "Masquage du nom"
-  ],
-  [
-    "邮箱脱敏",
-    "Masquage de l'adresse e-mail"
-  ],
-  [
-    "银行卡脱敏",
-    "Masquage de la carte bancaire"
-  ],
-  [
-    "自定义脱敏字符",
-    "Caractères de masquage personnalisés"
-  ],
-  [
-    "主要",
-    "Principal"
-  ],
-  [
-    "危险",
-    "Dangereux"
-  ],
-  [
-    "信息",
-    "Informations"
-  ],
-  [
-    "邮件",
-    "Courrier électronique"
-  ],
-  [
-    "文件",
-    "Fichier"
-  ],
-  [
-    "可关闭",
-    "Peut être fermé"
-  ],
-  [
-    "镂空",
-    "Perforé"
-  ],
-  [
-    "自定义无圆角",
-    "Angles arrondis personnalisés non"
-  ],
-  [
-    "不同裁剪",
-    "Différentes découpes"
-  ],
-  [
-    "点击可预览",
-    "Cliquez pour prévisualiser"
-  ],
-  [
-    "失败时显示",
-    "Afficher en cas d'erreur"
-  ],
-  [
-    "自定义圆角",
-    "Angles arrondis personnalisés"
-  ],
-  [
-    "设置颜色",
-    "Définir la couleur"
-  ],
-  [
-    "可滑动",
-    "Déplaçable"
-  ],
-  [
-    "左滑编辑",
-    "Swipe gauche pour éditer"
-  ],
-  [
-    "编辑",
-    "Éditer"
-  ],
-  [
-    "右滑删除",
-    "Swipe droit pour supprimer"
-  ],
-  [
-    "账号",
-    "Compte"
-  ],
-  [
-    "我的订单",
-    "Mes commandes"
-  ],
-  [
-    "我的收藏",
-    "Mes favoris"
-  ],
-  [
-    "筛选",
-    "Filtrer"
-  ],
-  [
-    "长按项即可拖动排序",
-    "Appuyez longuement sur l'élément pour le trier par drag and drop"
-  ],
-  [
-    "单列排序",
-    "Tri par colonne unique"
-  ],
-  [
-    "不需要长按",
-    "Pas besoin d'appuyer longuement"
-  ],
-  [
-    "结合列表使用",
-    "Utiliser avec une liste"
-  ],
-  [
-    "多列排序",
-    "Tri par plusieurs colonnes"
-  ],
-  [
-    "结合图片使用",
-    "Utiliser avec une image"
-  ],
-  [
-    "禁用手势",
-    "Désactiver les gestes"
-  ],
-  [
-    "自定义样式2",
-    "Style personnalisé 2"
-  ],
-  [
-    "无图片",
-    "Sans image"
-  ],
-  [
-    "圆角",
-    "Bords arrondis"
-  ],
-  [
-    "自定义大小",
-    "Taille personnalisée"
-  ],
-  [
-    "省略号",
-    "Ellipsis"
-  ],
-  [
-    "Badge 角标",
-    "Badge Angle"
-  ],
-  [
-    "NoticeBar 通知栏",
-    "NoticeBar Avis"
-  ],
-  [
-    "Countdown 倒计时",
-    "Countdown Compte à rebours"
-  ],
-  [
-    "Progress 进度条",
-    "Progress Barre de progression"
-  ],
-  [
-    "ProgressCircle 圆形进度条",
-    "ProgressCircle Barre de progression circulaire"
-  ],
-  [
-    "Skeleton 骨架图",
-    "Skeleton Schéma d'ossature"
-  ],
-  [
-    "LoadMore 加载更多",
-    "LoadMore Charger plus"
-  ],
-  [
-    "RollingNumber 数字滚动",
-    "RollingNumber Nombre roulant"
-  ],
-  [
-    "ActionSheet 操作菜单",
-    "ActionSheet Menu d'actions"
-  ],
-  [
-    "Popup 弹窗",
-    "Popup Fenêtre pop-up"
-  ],
-  [
-    "Confirm 确认框",
-    "Confirm Boîte de confirmation"
-  ],
-  [
-    "Toast 提示框",
-    "Toast Boîte de notification"
-  ],
-  [
-    "QRCode 二维码",
-    "QRCode Code QR"
-  ],
-  [
-    "Sign 签名",
-    "Sign Signature"
-  ],
-  [
-    "DayUts 日期",
-    "DayUts Date"
-  ],
-  [
-    "Vibrate 震动",
-    "Vibrate Vibration"
-  ],
-  [
-    "Cropper 图片裁剪",
-    "Cropper Découpe d'image"
-  ],
-  [
-    "Canvas 画布",
-    "Canvas Toile"
-  ],
-  [
-    "SVG 图标",
-    "SVG Icône"
-  ],
-  [
-    "SlideVerify 滑动验证",
-    "SlideVerify Vérification par glissement"
-  ],
-  [
-    "获取某个单位的结束时间",
-    "Obtenir l'heure de fin d'une unité"
-  ],
-  [
-    "是否同一天",
-    "Est-ce le même jour"
-  ],
-  [
-    "是否早于",
-    "Est-ce avant"
-  ],
-  [
-    "是否晚于",
-    "Est-ce après"
-  ],
-  [
-    "差值",
-    "Différence"
-  ],
-  [
-    "差值（单位）",
-    "Unité de la différence"
-  ],
-  [
-    "选择图片",
-    "Sélectionner une image"
-  ],
-  [
-    "可调节裁剪框大小",
-    "Redimensionner la zone de découpe"
-  ],
-  [
-    "预览图片",
-    "Prévisualiser l'image"
-  ],
-  [
-    "保存图片",
-    "Enregistrer l'image"
-  ],
-  [
-    "本页面内容由 canvas 渲染生成，是否立即预览图片效果？",
-    "Le contenu de cette page est généré par le rendu canvas. Voulez-vous prévisualiser immédiatement l'effet de l'image?"
-  ],
-  [
-    "基础动画",
-    "Animation de base"
-  ],
-  [
-    "淡入淡出",
-    "Fade-in et fade-out"
-  ],
-  [
-    "播放动画",
-    "Lancer l'animation"
-  ],
-  [
-    "滑入",
-    "Glisser"
-  ],
-  [
-    "旋转翻转",
-    "Rotation et retournement"
-  ],
-  [
-    "摇摆抖动",
-    "Oscillation"
-  ],
-  [
-    "特殊效果",
-    "Effets spéciaux"
-  ],
-  [
-    "组合动画",
-    "Animation combinée"
-  ],
-  [
-    "标题",
-    "Titre"
-  ],
-  [
-    "体重",
-    "Poids"
-  ],
-  [
-    "所在地区",
-    "Region"
-  ],
-  [
-    "出生年月",
-    "Date de naissance"
-  ],
-  [
-    "个人简介",
-    "Présentation"
-  ],
-  [
-    "请输入个人简介",
-    "Veuillez entrer votre présentation"
-  ],
-  [
-    "公开状态",
-    "Statut public"
-  ],
-  [
-    "重置",
-    "Réinitialiser"
-  ],
-  [
-    "提交",
-    "Soumettre"
-  ],
-  [
-    "未知",
-    "Inconnu"
-  ],
-  [
-    "篮球",
-    "Basketball"
-  ],
-  [
-    "足球",
-    "Football"
-  ],
-  [
-    "羽毛球",
-    "Badminton"
-  ],
-  [
-    "乒乓球",
-    "Ping-pong"
-  ],
-  [
-    "游泳",
-    "Natation"
-  ],
-  [
-    "用户名不能为空",
-    "Le nom d'utilisateur ne peut pas être vide"
-  ],
-  [
-    "用户名长度在3-20个字符之间",
-    "La longueur du nom d'utilisateur est comprise entre 3 et 20 caractères"
-  ],
-  [
-    "邮箱不能为空",
-    "L'adresse e-mail ne peut pas être vide"
-  ],
-  [
-    "邮箱格式不正确",
-    "Le format de l'adresse e-mail est incorrect"
-  ],
-  [
-    "身高不能为空",
-    "La taille ne peut pas être vide"
-  ],
-  [
-    "身高在160-190cm之间",
-    "La taille est comprise entre 160 et 190 cm"
-  ],
-  [
-    "请输入验证码",
-    "Veuillez entrer le code de vérification"
-  ],
-  [
-    "登录",
-    "Connexion"
-  ],
-  [
-    "购物车 ({num})",
-    "Panier ({num})"
-  ],
-  [
-    "完成",
-    "Terminé"
-  ],
-  [
-    "管理",
-    "Gestion"
-  ],
-  [
-    "删除",
-    "Supprimer"
-  ],
-  [
-    "全选",
-    "Tout cocher"
-  ],
-  [
-    "合计",
-    "Total"
-  ],
-  [
-    "去结算",
-    "Passer à la caisse"
-  ],
-  [
-    "温馨提示",
-    "Remarque"
-  ],
-  [
-    "确定删除该商品吗？",
-    "Êtes-vous sûr de supprimer cet article?"
-  ],
-  [
-    "删除成功",
-    "Suppression réussie"
-  ],
-  [
-    "请先选择商品",
-    "Veuillez sélectionner un article d'abord"
-  ],
-  [
-    "确定删除选中的商品吗？",
-    "Êtes-vous sûr de supprimer les articles sélectionnés?"
-  ],
-  [
-    "您需支付 {price} 元，请确认支付",
-    "Vous devez payer {price} yuan, veuillez confirmer le paiement"
-  ],
-  [
-    "支付成功",
-    "Paiement réussi"
-  ],
-  [
-    "已设为默认",
-    "Défini comme préférence"
-  ],
-  [
-    "设为默认",
-    "Définir comme préférence"
-  ],
-  [
-    "修改",
-    "Modifier"
-  ],
-  [
-    "添加地址",
-    "Ajouter une adresse"
-  ],
-  [
-    "微信",
-    "WeChat"
-  ],
-  [
-    "父子关联",
-    "Association père-fils"
-  ],
-  [
-    "选中值",
-    "Valeur sélectionnée"
-  ],
-  [
-    "选中操作",
-    "Opération de sélection"
-  ],
-  [
-    "选中部分节点",
-    "Sélection de quelques nœuds"
-  ],
-  [
-    "获取选中节点",
-    "Obtention des nœuds sélectionnés"
-  ],
-  [
-    "获取半选节点",
-    "Obtention des nœuds semi-sélectionnés"
-  ],
-  [
-    "清空选中",
-    "Effacement de la sélection"
-  ],
-  [
-    "展开操作",
-    "Opération d'expansion"
-  ],
-  [
-    "展开部分节点",
-    "Expansion de quelques nœuds"
-  ],
-  [
-    "获取展开节点",
-    "Obtention des nœuds déployés"
-  ],
-  [
-    "展开所有",
-    "Expansion de tous"
-  ],
-  [
-    "收起所有",
-    "Réduction de tous"
-  ],
-  [
-    "开通账号",
-    "Ouverture de compte"
-  ],
-  [
-    "赠送500元",
-    "Don de 500 yuans"
-  ],
-  [
-    "完成实名认证",
-    "Complétion de l'authentification en ligne"
-  ],
-  [
-    "通过身份证认证",
-    "Authentification par carte d'identité"
-  ],
-  [
-    "绑定银行卡",
-    "Liaison de la carte bancaire"
-  ],
-  [
-    "绑定招商银行储蓄卡",
-    "Liaison de la carte de débit de la Banque commerciale de Chine"
-  ],
-  [
-    "首次充值",
-    "Premier recharge"
-  ],
-  [
-    "滑块大点",
-    "Bouton de curseur plus grand"
-  ],
-  [
-    "换个颜色",
-    "Changer de couleur"
-  ],
-  [
-    "最大50",
-    "Maximum 50"
-  ],
-  [
-    "自定义触发器",
-    "Déclencheur personnalisé"
-  ],
-  [
-    "打开选择器",
-    "Ouvrir le sélecteur"
-  ],
-  [
-    "多列",
-    "Plusieurs colonnes"
-  ],
-  [
-    "通过 children 配置多级数据，并使用 column-count 参数指定显示的列数",
-    "Configurer des données multi-niveaux via children et utiliser le paramètre column-count pour spécifier le nombre de colonnes affichées"
-  ],
-  [
-    "弹窗中使用",
-    "Utiliser dans la fenêtre pop-up"
-  ],
-  [
-    "打开",
-    "Ouvrir"
-  ],
-  [
-    "选择地区",
-    "Sélectionner la région"
-  ],
-  [
-    "绑定值",
-    "Lier la valeur"
-  ],
-  [
-    "下一步",
-    "Etape suivante"
-  ],
-  [
-    "确定",
-    "Confirmer"
-  ],
-  [
-    "关闭",
-    "Fermer"
-  ],
-  [
-    "显示取消按钮",
-    "Afficher le bouton Annuler"
-  ],
-  [
-    "修改按钮文案",
-    "Modifier le texte du bouton"
-  ],
-  [
-    "显示绑定值",
-    "Afficher la valeur liée"
+    "空数据",
+    "Données vides"
   ],
   [
     "时",
-    "Quand"
+    "h"
   ],
   [
     "时:分",
-    "Heure:Minute"
+    "h:mm"
   ],
   [
     "时:分:秒",
-    "Heure:Minute:Seconde"
+    "h:mm:ss"
   ],
   [
     "标签格式化",
@@ -1877,7 +681,7 @@
   ],
   [
     "显示分数",
-    "Afficher les points"
+    "Afficher les fractions"
   ],
   [
     "允许半星",
@@ -1929,7 +733,7 @@
   ],
   [
     "是否加密",
-    "Crypter ou non"
+    "Cryptage"
   ],
   [
     "车牌号键盘",
@@ -1940,192 +744,552 @@
     "Entrée numérique"
   ],
   [
-    "无头",
-    "Sans tête"
+    "密码输入",
+    "Entrée de mot de passe"
   ],
   [
-    "左侧",
-    "Gauche"
+    "可清除",
+    "Effaçable"
   ],
   [
-    "右侧",
-    "Droite"
+    "左右插槽",
+    "Emplacements gauche et droit"
   ],
   [
-    "隐藏取消按钮",
-    "Masquer le bouton Annuler"
+    "保留精度",
+    "Précision conservée"
   ],
   [
-    "自定义文本",
-    "Texte personnalisé"
+    "精度",
+    "Précision"
   ],
   [
-    "关闭前钩子",
-    "Hook avant la fermeture"
+    "左图标",
+    "Icône gauche"
   ],
   [
-    "显示时长",
-    "Durée d'affichage"
+    "右图标",
+    "Icône droite"
   ],
   [
-    "确定要删除吗？",
-    "Êtes-vous sûr de vouloir supprimer?"
+    "自动聚焦",
+    "Auto - focus"
   ],
   [
-    "确定要删除吗？3秒后自动关闭",
-    "Êtes-vous sûr de vouloir supprimer? La fenêtre se fermera automatiquement dans 3 secondes"
+    "长度为6",
+    "Longueur de 6"
   ],
   [
-    "带标题、描述",
-    "Avec titre et description"
+    "步进为10",
+    "Pas de 10"
   ],
   [
-    "无法点击遮罩关闭",
-    "Impossible de fermer en cliquant sur le masque"
+    "最小为10",
+    "Minimum de 10"
   ],
   [
-    "不需要取消按钮",
-    "Pas besoin de bouton Annuler"
+    "最大为50",
+    "Maximum de 50"
   ],
   [
-    "插槽用法",
-    "Utilisation de la fente"
+    "可以小数",
+    "Avec décimales"
   ],
   [
-    "反馈",
-    "Retour"
+    "可以输入",
+    "Entrée possible"
   ],
   [
-    "删除好友会同时删除所有聊天记录",
-    "Supprimer un ami supprimera également tous les enregistrements de conversation"
+    "用户名",
+    "Nom d'utilisateur"
   ],
   [
-    "删除好友",
-    "Supprimer un ami"
+    "请输入用户名",
+    "Veuillez entrer votre nom d'utilisateur"
   ],
   [
-    "确定要删除好友吗？",
-    "Êtes-vous sûr de vouloir supprimer l'ami?"
+    "选择器",
+    "Sélecteur"
   ],
   [
-    "点我关闭",
-    "Cliquez sur moi pour fermer"
+    "范围选",
+    "Sélection de plage"
   ],
   [
-    "确定要关闭吗？",
-    "Êtes-vous sûr de vouloir fermer?"
+    "开始 / 结束",
+    "Début / Fin"
   ],
   [
-    "支付宝",
-    "Alipay"
+    "禁用部分日期",
+    "Désactiver certaines dates"
   ],
   [
-    "Image 图片",
-    "Image Image"
+    "日历长列表",
+    "Liste longue du calendrier"
   ],
   [
-    "Icon 图标",
-    "Icône Icône"
+    "打开日历长列表",
+    "Ouvrir la liste longue du calendrier"
   ],
   [
-    "Tag 标签",
-    "Balise Balise"
+    "日历面板",
+    "Panneau du calendrier"
   ],
   [
-    "Form 表单验证",
-    "Validation de formulaire Validation de formulaire"
+    "自定义文案和颜色",
+    "Personnaliser le texte et les couleurs"
   ],
   [
-    "Input 输入框",
-    "Zone de saisie Zone de saisie"
+    "显示头",
+    "Afficher l'en-tête"
   ],
   [
-    "Textarea 文本域",
-    "Zone de texte Zone de texte"
+    "显示星期",
+    "Afficher les jours de la semaine"
   ],
   [
-    "InputNumber 计数器",
-    "Compteur Compteur"
+    "显示其他月份",
+    "Afficher les autres mois"
   ],
   [
-    "InputOtp 口令输入",
-    "Entrée de code d'authentification Entrée de code d'authentification"
+    "不同位置",
+    "Différentes positions"
   ],
   [
-    "Keyboard 键盘",
-    "Clavier Clavier"
+    "顶部",
+    "Haut"
   ],
   [
-    "Radio 单选框",
-    "Case à cocher unique Case à cocher unique"
+    "中间",
+    "Milieu"
   ],
   [
-    "Checkbox 多选框",
-    "Cases à cocher multiples Cases à cocher multiples"
+    "底部",
+    "Bas"
   ],
   [
-    "Switch 开关",
-    "Commutateur Commutateur"
+    "不同类型",
+    "Différents types"
   ],
   [
-    "Rate 评分",
-    "Évaluation Évaluation"
+    "成功",
+    "Succès"
   ],
   [
-    "Slider 滑块",
-    "Curseur Curseur"
+    "失败",
+    "Erreur"
   ],
   [
-    "Select 选择器",
-    "Sélecteur Sélecteur"
+    "警告",
+    "Avertissement"
   ],
   [
-    "SelectDate 日期选择器",
-    "Sélecteur de date Sélecteur de date"
+    "问题",
+    "Problème"
   ],
   [
-    "SelectTime 时间选择器",
-    "Sélecteur d'heure Sélecteur d'heure"
+    "带图标",
+    "Avec icône"
   ],
   [
-    "Cascader 级联选择器",
-    "Sélecteur en cascade Sélecteur en cascade"
+    "设置速度",
+    "Réglage de la vitesse"
   ],
   [
-    "Upload 文件上传",
-    "Téléchargement de fichiers Téléchargement de fichiers"
+    "垂直方向",
+    "Verticalement"
   ],
   [
-    "Calendar 日历",
-    "Calendrier Calendrier"
+    "3秒后加载完成",
+    "Chargement terminé dans 3 secondes"
   ],
   [
-    "支付失败",
-    "Paiement échoué"
+    "隐藏为 00 的值",
+    "Masquer les valeurs égales à 00"
   ],
   [
-    "授权信息仅用于用户登录",
-    "Les informations d'autorisation sont uniquement utilisées pour la connexion de l'utilisateur"
+    "指定天数",
+    "Nombre de jours spécifié"
   ],
   [
-    "登录授权失败",
-    "Autorisation de connexion échouée"
+    "自定义模板",
+    "Modèle personnalisé"
   ],
   [
-    "获取短信验证码",
-    "Obtenir un code de vérification par SMS"
+    "指定小时",
+    "Heure spécifiée"
   ],
   [
-    "验证码",
-    "Code de vérification"
+    "指定分钟",
+    "Minute spécifiée"
   ],
   [
-    "发送短信",
-    "Envoyer un SMS"
+    "指定秒",
+    "Seconde spécifiée"
+  ],
+  [
+    "完成后提示",
+    "Message de notification après l'exécution"
+  ],
+  [
+    "3秒后开始倒计时",
+    "Compte à rebours démarré dans 3 secondes"
+  ],
+  [
+    "结合按钮",
+    "Combinaison avec un bouton"
+  ],
+  [
+    "购买",
+    "Acheter"
+  ],
+  [
+    "消息",
+    "Message"
+  ],
+  [
+    "结合图片",
+    "Combinaison avec une image"
+  ],
+  [
+    "结合图标",
+    "Combinaison avec une icône"
+  ],
+  [
+    "水印文本",
+    "Texte d'eau"
+  ],
+  [
+    "透明度",
+    "Opacité"
+  ],
+  [
+    "旋转角度",
+    "Angle de rotation"
+  ],
+  [
+    "请输入验证码",
+    "Veuillez entrer le code de vérification"
+  ],
+  [
+    "登录",
+    "Connexion"
+  ],
+  [
+    "购物车 ({num})",
+    "Panier ({num})"
+  ],
+  [
+    "完成",
+    "Terminé"
+  ],
+  [
+    "管理",
+    "Gérer"
+  ],
+  [
+    "删除",
+    "Supprimer"
+  ],
+  [
+    "全选",
+    "Tout cocher"
+  ],
+  [
+    "合计",
+    "Total"
+  ],
+  [
+    "去结算",
+    "Passer au paiement"
+  ],
+  [
+    "温馨提示",
+    "Remarque"
+  ],
+  [
+    "确定删除该商品吗？",
+    "Êtes-vous sûr de supprimer cet article?"
+  ],
+  [
+    "删除成功",
+    "Suppression réussie"
+  ],
+  [
+    "请先选择商品",
+    "Veuillez sélectionner un article d'abord"
+  ],
+  [
+    "确定删除选中的商品吗？",
+    "Êtes-vous sûr de supprimer les articles sélectionnés?"
+  ],
+  [
+    "您需支付 {price} 元，请确认支付",
+    "Vous devez payer {price} yuan. Confirmer le paiement"
+  ],
+  [
+    "支付成功",
+    "Paiement réussi"
+  ],
+  [
+    "已设为默认",
+    "Défaut"
+  ],
+  [
+    "设为默认",
+    "Définir comme défaut"
+  ],
+  [
+    "修改",
+    "Modifier"
+  ],
+  [
+    "添加地址",
+    "Ajouter une adresse"
+  ],
+  [
+    "主要",
+    "Principal"
+  ],
+  [
+    "危险",
+    "Danger"
+  ],
+  [
+    "信息",
+    "Information"
+  ],
+  [
+    "邮件",
+    "Courrier"
+  ],
+  [
+    "日历",
+    "Calendrier"
+  ],
+  [
+    "文件",
+    "Fichier"
+  ],
+  [
+    "可关闭",
+    "Peut être fermé"
+  ],
+  [
+    "镂空",
+    "Perforé"
+  ],
+  [
+    "自定义无圆角",
+    "Personnalisé sans coins arrondis"
+  ],
+  [
+    "不同裁剪",
+    "Différentes découpes"
+  ],
+  [
+    "点击可预览",
+    "Cliquez pour prévisualiser"
+  ],
+  [
+    "失败时显示",
+    "Afficher en cas d'erreur"
+  ],
+  [
+    "自定义圆角",
+    "Personnalisé avec coins arrondis"
+  ],
+  [
+    "设置颜色",
+    "Définir la couleur"
+  ],
+  [
+    "设置大小",
+    "Définir la taille"
+  ],
+  [
+    "集成 iconfont 与 remixicon 图标库，展示部分示例",
+    "Intégration des bibliothèques d'icônes iconfont et remixicon, présentation de quelques exemples"
+  ],
+  [
+    "iconfont",
+    "iconfont"
+  ],
+  [
+    "remixicon",
+    "remixicon"
+  ],
+  [
+    "复制成功",
+    "Copie réussie"
+  ],
+  [
+    "普通",
+    "Ordinaire"
+  ],
+  [
+    "关于{name}",
+    "À propos de {name}"
+  ],
+  [
+    "联系客服",
+    "Contactez le service client"
+  ],
+  [
+    "退出登录",
+    "Déconnexion"
+  ],
+  [
+    "确定退出登录吗？",
+    "Êtes-vous sûr de vouloir vous déconnecter?"
+  ],
+  [
+    "深色模式",
+    "Mode sombre"
+  ],
+  [
+    "多语言",
+    "Plusieurs langues"
+  ],
+  [
+    "字体大小",
+    "Taille de police"
+  ],
+  [
+    "访问官网",
+    "Accéder au site web officiel"
+  ],
+  [
+    "社交",
+    "Réseaux sociaux"
+  ],
+  [
+    "帖子详情",
+    "Détails du message"
+  ],
+  [
+    "商城",
+    "Magasin"
+  ],
+  [
+    "商品分类",
+    "Catégies de produits"
+  ],
+  [
+    "商品详情",
+    "Détails du produit"
+  ],
+  [
+    "商品列表、筛选",
+    "Liste et filtrage des produits"
+  ],
+  [
+    "购物车",
+    "Panier d'achat"
+  ],
+  [
+    "订单列表、详情",
+    "Liste et détails des commandes"
+  ],
+  [
+    "收货地址",
+    "Adresse de livraison"
+  ],
+  [
+    "聊天",
+    "Chat"
+  ],
+  [
+    "对话列表、历史记录",
+    "Liste et historique des conversations"
+  ],
+  [
+    "流式回复",
+    "Réponses en flux"
+  ],
+  [
+    "是否晚于",
+    "Est-ce après"
+  ],
+  [
+    "差值",
+    "Différence"
+  ],
+  [
+    "差值（单位）",
+    "Différence (unité)"
+  ],
+  [
+    "选择图片",
+    "Choisir une image"
+  ],
+  [
+    "可调节裁剪框大小",
+    "Taille de la zone de découpe réglable"
+  ],
+  [
+    "预览图片",
+    "Aperçu de l'image"
+  ],
+  [
+    "保存图片",
+    "Enregistrer l'image"
+  ],
+  [
+    "本页面内容由 canvas 渲染生成，是否立即预览图片效果？",
+    "Le contenu de cette page est généré par le rendu canvas. Voulez-vous prévisualiser immédiatement l'effet de l'image?"
+  ],
+  [
+    "基础动画",
+    "Animation de base"
+  ],
+  [
+    "淡入淡出",
+    "Fade in/out"
+  ],
+  [
+    "播放动画",
+    "Lire l'animation"
+  ],
+  [
+    "滑入",
+    "Glisser"
+  ],
+  [
+    "旋转翻转",
+    "Rotation et retournement"
+  ],
+  [
+    "摇摆抖动",
+    "Oscillation et tremblement"
+  ],
+  [
+    "特殊效果",
+    "Effets spéciaux"
+  ],
+  [
+    "组合动画",
+    "Animation combinée"
+  ],
+  [
+    "ID",
+    "ID"
+  ],
+  [
+    "用户信息",
+    "Informations utilisateur"
+  ],
+  [
+    "跳转",
+    "Redirection"
+  ],
+  [
+    "带参数",
+    "Avec paramètres"
   ],
   [
     "{n}s后重新获取",
-    "{n} s pour obtenir à nouveau"
+    "Récupération après {n} s"
   ],
   [
     "获取验证码",
@@ -2133,15 +1297,15 @@
   ],
   [
     "短信已发送，请查收",
-    "Le SMS a été envoyé, veuillez vérifier"
+    "Le message SMS a été envoyé, veuillez vérifier"
   ],
   [
     "请填写验证码",
-    "Veuillez entrer le code de vérification"
+    "Veuillez saisir le code de vérification"
   ],
   [
     "请填写正确的手机号格式",
-    "Veuillez entrer le format de numéro de téléphone correct"
+    "Veuillez saisir le format de numéro de téléphone correct"
   ],
   [
     "全局字号",
@@ -2149,7 +1313,7 @@
   ],
   [
     "这是一段示例文字，用于预览不同字号的效果。",
-    "Ceci est un texte d'exemple pour prévisualiser les effets de différentes tailles de police."
+    "Voici un texte d'exemple pour prévisualiser les effets de différentes tailles de police."
   ],
   [
     "默认 1.0",
@@ -2180,164 +1344,196 @@
     "Bouton"
   ],
   [
-    "体重不能为空",
-    "Le poids ne peut pas être vide."
+    "Image 图片",
+    "Image"
   ],
   [
-    "体重在40-100kg之间",
-    "Le poids doit être compris entre 40 et 100 kg."
+    "Icon 图标",
+    "Icône"
   ],
   [
-    "标签不能为空",
-    "Le libellé ne peut pas être vide."
+    "Tag 标签",
+    "Étiquette"
   ],
   [
-    "标签最多选择2个",
-    "Au plus 2 libellés peuvent être sélectionnés."
+    "Form 表单验证",
+    "Validation de formulaire"
   ],
   [
-    "性别不能为空",
-    "Le sexe ne peut pas être vide."
+    "Input 输入框",
+    "Zone de saisie"
   ],
   [
-    "出生年月不能为空",
-    "La date de naissance ne peut pas être vide."
+    "Textarea 文本域",
+    "Zone de texte"
   ],
   [
-    "出生年月不大于2010-01-01",
-    "La date de naissance ne doit pas être supérieure à 2010-01-01."
+    "长按项即可拖动排序",
+    "Appuyez longuement sur l'élément pour le trier par drag and drop"
   ],
   [
-    "联系人不能为空",
-    "Le contact ne peut pas être vide."
+    "单列排序",
+    "Tri par colonne unique"
   ],
   [
-    "提交成功",
-    "Soumission réussie."
+    "不需要长按",
+    "Pas besoin d'appuyer longuement"
   ],
   [
-    "单个 true / false",
-    "Un seul true / false"
+    "结合列表使用",
+    "Utiliser avec une liste"
   ],
   [
-    "带索引、地区选择",
-    "Avec index, sélection de région"
+    "多列排序",
+    "Tri par plusieurs colonnes"
   ],
   [
-    "换个分隔符",
-    "Changer le séparateur"
+    "结合图片使用",
+    "Utiliser avec une image"
   ],
   [
-    "列表高度小一点",
-    "La hauteur de la liste est un peu plus petite."
+    "禁用手势",
+    "Désactiver les gestes"
   ],
   [
-    "范围选",
-    "Sélectionner une plage"
+    "自定义样式2",
+    "Style personnalisé 2"
   ],
   [
-    "禁用部分日期",
-    "Désactiver certaines dates"
+    "无图片",
+    "Sans image"
   ],
   [
-    "日历长列表",
-    "Liste longue du calendrier"
+    "圆角",
+    "Bords arrondis"
   ],
   [
-    "打开日历长列表",
-    "Ouvrir la liste longue du calendrier"
+    "自定义大小",
+    "Taille personnalisée"
   ],
   [
-    "日历面板",
-    "Panneau du calendrier"
+    "省略号",
+    "Ellipse"
   ],
   [
-    "自定义文案和颜色",
-    "Personnaliser le texte et les couleurs"
+    "多行省略号",
+    "Ellipse multi-ligne"
   ],
   [
-    "显示头",
-    "Afficher la tête"
+    "自定义尺寸",
+    "Dimension personnalisée"
   ],
   [
-    "头像上传成功",
-    "L'avatar a été téléchargé avec succès"
+    "金额",
+    "Montant"
   ],
   [
-    "编辑昵称",
-    "Modifier le pseudo"
+    "手机号脱敏",
+    "Masquage du numéro de téléphone"
   ],
   [
-    "请输入昵称",
-    "Veuillez entrer un pseudo"
+    "姓名脱敏",
+    "Masquage du nom"
   ],
   [
-    "请设置2-20个字符，不包括@<>/等无效字符",
-    "Veuillez définir 2 - 20 caractères, sans compter les caractères invalides tels que @<>/"
+    "邮箱脱敏",
+    "Masquage de l'adresse e-mail"
   ],
   [
-    "确认",
-    "Confirmer"
+    "银行卡脱敏",
+    "Masquage de la carte bancaire"
   ],
   [
-    "昵称长度需在2-20个字符之间",
-    "La longueur du pseudo doit être comprise entre 2 et 20 caractères"
+    "自定义脱敏字符",
+    "Caractères de masquage personnalisés"
   ],
   [
-    "昵称不能包含@<>/等特殊字符",
-    "Le pseudo ne peut pas contenir de caractères spéciaux tels que @<>/"
+    "禁用状态，无法拖拽",
+    "État désactivé, impossible de draguer"
   ],
   [
-    "编辑简介",
-    "Modifier la biographie"
+    "不吸附边缘，任意位置可拖拽",
+    "Ne colle pas aux bords, peut être dragué à n'importe quelle position"
   ],
   [
-    "简介不能为空",
-    "La biographie ne peut pas être vide"
+    "这是一个提示",
+    "Ceci est une indication"
   ],
   [
-    "提示",
-    "Avertissement"
+    "左间隔",
+    "Intervalle gauche"
   ],
   [
-    "为提供更好的服务，我们邀请您填写昵称、头像等公开信息",
-    "Pour offrir un meilleur service, nous vous invitons à compléter vos informations publiques telles que le pseudo, l'avatar, etc."
+    "右移动",
+    "Déplacement vers la droite"
   ],
   [
-    "头像",
-    "Avatar"
+    "左移动",
+    "Déplacement vers la gauche"
   ],
   [
-    "昵称",
-    "Pseudo"
+    "多个数据",
+    "Plusieurs données"
   ],
   [
-    "点击输入昵称",
-    "Cliquez pour entrer un pseudo"
+    "点击收起",
+    "Cliquez pour réduire"
   ],
   [
-    "取消",
-    "Annuler"
+    "点击展开",
+    "Cliquez pour déplier"
   ],
   [
-    "请上传头像",
-    "Veuillez télécharger un avatar"
+    "ref 方式调用",
+    "Appel par la méthode ref"
   ],
   [
-    "登录中",
-    "Connexion en cours"
+    "自定义图标、文字、大小",
+    "Icône, texte et taille personnalisés"
   ],
   [
-    "手机登录",
-    "Connexion mobile"
+    "上传证件照",
+    "Télécharger une photo d'identité"
   ],
   [
-    "未注册的手机号登录成功后将自动注册",
-    "Un numéro de téléphone non enregistré sera automatiquement enregistré après une connexion réussie"
+    "多选",
+    "Sélection multiple"
   ],
   [
-    "请输入手机号",
-    "Veuillez entrer un numéro de téléphone"
+    "限制 3 个",
+    "Limité à 3"
+  ],
+  [
+    "边框",
+    "Cadre"
+  ],
+  [
+    "显示字数",
+    "Nombre de caractères affichés"
+  ],
+  [
+    "自动增高",
+    "Augmentation automatique"
+  ],
+  [
+    "其他颜色",
+    "Autres couleurs"
+  ],
+  [
+    "大一点",
+    "Un peu plus grand"
+  ],
+  [
+    "正方形",
+    "Carré"
+  ],
+  [
+    "需登录",
+    "Connexion requise"
+  ],
+  [
+    "标题",
+    "Titre"
   ],
   [
     "插槽",
@@ -2345,23 +1541,27 @@
   ],
   [
     "使用 PT 自定义颜色",
-    "Utiliser les couleurs personnalisées PT"
+    "Utiliser PT pour personnaliser la couleur"
   ],
   [
     "自定义返回图标",
-    "Icône de retour personnalisée"
+    "Personnaliser l'icône de retour"
+  ],
+  [
+    "禁用返回按钮",
+    "Désactiver le bouton de retour"
   ],
   [
     "自定义返回路径",
-    "Chemin de retour personnalisé"
+    "Personnaliser le chemin de retour"
   ],
   [
     "自定义标题内容",
-    "Contenu de titre personnalisé"
+    "Personnaliser le contenu du titre"
   ],
   [
     "显示滑块",
-    "Afficher le curseur"
+    "Afficher la glissière"
   ],
   [
     "添加间距",
@@ -2373,7 +1573,7 @@
   ],
   [
     "适用于标签数量不多的情况",
-    "S'applique aux cas où le nombre d'étiquettes est faible"
+    "Conçu pour un nombre limité d'étiquettes"
   ],
   [
     "居中",
@@ -2401,23 +1601,411 @@
   ],
   [
     "确认收货",
-    "Confirmer la réception des marchandises"
+    "Confirmer la réception"
   ],
   [
     "评价",
-    "Évaluer"
+    "Avis"
   ],
   [
-    "禁用状态，无法拖拽",
-    "Statut de désactivation, impossible à draguer"
+    "浅色",
+    "Couleur claire"
   ],
   [
-    "不吸附边缘，任意位置可拖拽",
-    "Ne s'accroche pas au bord, peut être dragué à n'importe quel endroit"
+    "深色",
+    "Couleur foncée"
   ],
   [
-    "这是一个提示",
-    "Voici une indication"
+    "只显示图标",
+    "Afficher seulement les icônes"
+  ],
+  [
+    "文本模式",
+    "Mode texte"
+  ],
+  [
+    "带边框",
+    "Avec bordure"
+  ],
+  [
+    "圆角按钮",
+    "Bouton à coins arrondis"
+  ],
+  [
+    "带左侧图标",
+    "Avec icône à gauche"
+  ],
+  [
+    "小",
+    "Petit"
+  ],
+  [
+    "默认",
+    "Par défaut"
+  ],
+  [
+    "大",
+    "Grand"
+  ],
+  [
+    "无权限",
+    "Pas autorisé"
+  ],
+  [
+    "服务异常",
+    "Service anormal"
+  ],
+  [
+    "请在微信浏览器中打开",
+    "Veuillez ouvrir dans le navigateur WeChat"
+  ],
+  [
+    "已取消支付",
+    "Paiement annulé"
+  ],
+  [
+    "支付失败",
+    "Paiement échoué"
+  ],
+  [
+    "授权信息仅用于用户登录",
+    "Les informations d'autorisation sont uniquement utilisées pour la connexion de l'utilisateur"
+  ],
+  [
+    "登录授权失败",
+    "Erreur d'autorisation de connexion"
+  ],
+  [
+    "获取短信验证码",
+    "Obtenir le code de vérification SMS"
+  ],
+  [
+    "验证码",
+    "Code de vérification"
+  ],
+  [
+    "发送短信",
+    "Envoyer un SMS"
+  ],
+  [
+    "InputNumber 计数器",
+    "Compteur InputNumber"
+  ],
+  [
+    "InputOtp 口令输入",
+    "Entrée de code OTP InputOtp"
+  ],
+  [
+    "Keyboard 键盘",
+    "Clavier Keyboard"
+  ],
+  [
+    "Radio 单选框",
+    "Boîte de sélection Radio"
+  ],
+  [
+    "Checkbox 多选框",
+    "Cases à cocher Checkbox"
+  ],
+  [
+    "Switch 开关",
+    "Commutateur Switch"
+  ],
+  [
+    "Rate 评分",
+    "Note Rate"
+  ],
+  [
+    "Slider 滑块",
+    "Curseur Slider"
+  ],
+  [
+    "Select 选择器",
+    "Sélecteur Select"
+  ],
+  [
+    "SelectDate 日期选择器",
+    "Sélecteur de date SelectDate"
+  ],
+  [
+    "SelectTime 时间选择器",
+    "Sélecteur d'heure SelectTime"
+  ],
+  [
+    "Cascader 级联选择器",
+    "Sélecteur en cascade Cascader"
+  ],
+  [
+    "Upload 文件上传",
+    "Téléchargement de fichiers Upload"
+  ],
+  [
+    "Calendar 日历",
+    "Calendrier Calendar"
+  ],
+  [
+    "Flex 弹性布局",
+    "Mise en page flexible Flex"
+  ],
+  [
+    "Tabs 标签页",
+    "Onglets Tabs"
+  ],
+  [
+    "Collapse 折叠面板",
+    "Panneau de repli Collapse"
+  ],
+  [
+    "Sticky 吸顶",
+    "Fixation collante Sticky"
+  ],
+  [
+    "TopBar 导航栏",
+    "Barre de navigation TopBar"
+  ],
+  [
+    "FloatView 悬浮视图",
+    "Vue flottante FloatView"
+  ],
+  [
+    "获取展开节点",
+    "Obtenir le nœud déployé"
+  ],
+  [
+    "展开所有",
+    "Déployer tout"
+  ],
+  [
+    "收起所有",
+    "Réduire tout"
+  ],
+  [
+    "开通账号",
+    "Ouvrir un compte"
+  ],
+  [
+    "赠送500元",
+    "Offrir 500 yuans"
+  ],
+  [
+    "完成实名认证",
+    "Compléter l'authentification"
+  ],
+  [
+    "通过身份证认证",
+    "Valider l'identité via la carte d'identité"
+  ],
+  [
+    "绑定银行卡",
+    "Lier une carte bancaire"
+  ],
+  [
+    "绑定招商银行储蓄卡",
+    "Lier une carte de débit de la China Merchants Bank"
+  ],
+  [
+    "首次充值",
+    "Première recharge"
+  ],
+  [
+    "充值1000元",
+    "Recharger 1000 yuans"
+  ],
+  [
+    "完成首笔交易",
+    "Effectuer la première transaction"
+  ],
+  [
+    "优选灵活配置混合A",
+    "Hybride A de configuration flexible optimisée"
+  ],
+  [
+    "1000元起",
+    "À partir de 1000 yuans"
+  ],
+  [
+    "禁用切换按钮",
+    "Désactiver le bouton de basculement"
+  ],
+  [
+    "动态内容",
+    "Contenu dynamique"
+  ],
+  [
+    "自定义高度",
+    "Hauteur personnalisée"
+  ],
+  [
+    "多页数",
+    "Plusieurs pages"
+  ],
+  [
+    "上一页",
+    "Page précédente"
+  ],
+  [
+    "下一页",
+    "Page suivante"
+  ],
+  [
+    "范围选择",
+    "Sélection de plage"
+  ],
+  [
+    "显示值",
+    "Valeur affichée"
+  ],
+  [
+    "步长10",
+    "Pas de 10"
+  ],
+  [
+    "滑块大点",
+    "Curseur plus grand"
+  ],
+  [
+    "换个颜色",
+    "Changer de couleur"
+  ],
+  [
+    "最大50",
+    "Maximum 50"
+  ],
+  [
+    "自定义触发器",
+    "Déclencheur personnalisé"
+  ],
+  [
+    "打开选择器",
+    "Ouvrir le sélecteur"
+  ],
+  [
+    "多列",
+    "Plusieurs colonnes"
+  ],
+  [
+    "通过 children 配置多级数据，并使用 column-count 参数指定显示的列数",
+    "Configurer des données multi-niveaux via children et utiliser le paramètre column-count pour spécifier le nombre de colonnes affichées"
+  ],
+  [
+    "弹窗中使用",
+    "Utiliser dans une fenêtre modale"
+  ],
+  [
+    "打开",
+    "Ouvrir"
+  ],
+  [
+    "选择地区",
+    "Sélectionner la région"
+  ],
+  [
+    "绑定值",
+    "Valeur liée"
+  ],
+  [
+    "下一步",
+    "Suivant"
+  ],
+  [
+    "确定",
+    "OK"
+  ],
+  [
+    "关闭",
+    "Fermer"
+  ],
+  [
+    "显示取消按钮",
+    "Afficher le bouton Annuler"
+  ],
+  [
+    "修改按钮文案",
+    "Modifier le texte du bouton"
+  ],
+  [
+    "显示绑定值",
+    "Afficher la valeur liée"
+  ],
+  [
+    "已阅读并同意",
+    "Lu et accepté"
+  ],
+  [
+    "用户协议",
+    "Conditions d'utilisation"
+  ],
+  [
+    "隐私政策",
+    "Politique de confidentialité"
+  ],
+  [
+    "请先阅读并同意《用户协议》和《隐私政策》",
+    "Veuillez lire et accepter les Conditions d'utilisation et la Politique de confidentialité avant de continuer"
+  ],
+  [
+    "我的昵称",
+    "Mon pseudo"
+  ],
+  [
+    "简介",
+    "Présentation"
+  ],
+  [
+    "介绍一下自己",
+    "Décris-toi"
+  ],
+  [
+    "性别",
+    "Genre"
+  ],
+  [
+    "编辑性别",
+    "Modifier le genre"
+  ],
+  [
+    "生日",
+    "Date de naissance"
+  ],
+  [
+    "选择生日",
+    "Choisir la date de naissance"
+  ],
+  [
+    "地区",
+    "Région"
+  ],
+  [
+    "选择所在的地区",
+    "Choisir la région où vous êtes"
+  ],
+  [
+    "选择性别",
+    "Choisir le genre"
+  ],
+  [
+    "保密",
+    "Confidentiel"
+  ],
+  [
+    "男",
+    "Homme"
+  ],
+  [
+    "女",
+    "Femme"
+  ],
+  [
+    "性别设置成功",
+    "Le genre a été configuré avec succès"
+  ],
+  [
+    "生日设置成功",
+    "La date de naissance a été configurée avec succès"
+  ],
+  [
+    "地区设置成功",
+    "La région a été configurée avec succès"
   ],
   [
     "删除地址后无法恢复，确认要删除该地址吗？",
@@ -2441,7 +2029,7 @@
   ],
   [
     "选择省市区",
-    "Choisir la province, la ville et le district"
+    "Choisissez la province, la ville et le district"
   ],
   [
     "详细地址",
@@ -2498,5 +2086,325 @@
   [
     "隐私设置",
     "Paramètres de confidentialité"
+  ],
+  [
+    "不需要取消按钮",
+    "Pas de bouton d'annulation"
+  ],
+  [
+    "插槽用法",
+    "Utilisation des emplacements"
+  ],
+  [
+    "反馈",
+    "Retours"
+  ],
+  [
+    "删除好友会同时删除所有聊天记录",
+    "Supprimer un ami supprimera également tous les enregistrements de conversation"
+  ],
+  [
+    "删除好友",
+    "Supprimer un ami"
+  ],
+  [
+    "确定要删除好友吗？",
+    "Êtes-vous sûr de vouloir supprimer cet ami?"
+  ],
+  [
+    "点我关闭",
+    "Cliquez sur moi pour fermer"
+  ],
+  [
+    "确定要关闭吗？",
+    "Êtes-vous sûr de vouloir fermer?"
+  ],
+  [
+    "支付宝",
+    "Alipay"
+  ],
+  [
+    "微信",
+    "WeChat"
+  ],
+  [
+    "树形结构",
+    "Structure en arborescence"
+  ],
+  [
+    "父子关联",
+    "Association père-fils"
+  ],
+  [
+    "选中值",
+    "Valeur sélectionnée"
+  ],
+  [
+    "选中操作",
+    "Opération de sélection"
+  ],
+  [
+    "选中部分节点",
+    "Sélectionner une partie des nœuds"
+  ],
+  [
+    "获取选中节点",
+    "Obtenir les nœuds sélectionnés"
+  ],
+  [
+    "获取半选节点",
+    "Obtenir les nœuds semi-sélectionnés"
+  ],
+  [
+    "清空选中",
+    "Vider la sélection"
+  ],
+  [
+    "展开操作",
+    "Opération d'expansion"
+  ],
+  [
+    "展开部分节点",
+    "Développer une partie des nœuds"
+  ],
+  [
+    "游泳",
+    "Nager"
+  ],
+  [
+    "用户名不能为空",
+    "Le nom d'utilisateur ne peut pas être vide"
+  ],
+  [
+    "用户名长度在3-20个字符之间",
+    "La longueur du nom d'utilisateur est comprise entre 3 et 20 caractères"
+  ],
+  [
+    "邮箱不能为空",
+    "L'adresse e-mail ne peut pas être vide"
+  ],
+  [
+    "邮箱格式不正确",
+    "Le format de l'adresse e-mail est incorrect"
+  ],
+  [
+    "身高不能为空",
+    "La taille ne peut pas être vide"
+  ],
+  [
+    "身高在160-190cm之间",
+    "La taille est comprise entre 160 et 190 cm"
+  ],
+  [
+    "体重不能为空",
+    "Le poids ne peut pas être vide"
+  ],
+  [
+    "体重在40-100kg之间",
+    "Le poids est compris entre 40 et 100 kg"
+  ],
+  [
+    "标签不能为空",
+    "Les étiquettes ne peuvent pas être vides"
+  ],
+  [
+    "标签最多选择2个",
+    "Au plus 2 étiquettes peuvent être sélectionnées"
+  ],
+  [
+    "性别不能为空",
+    "Le sexe ne peut pas être vide"
+  ],
+  [
+    "出生年月不能为空",
+    "La date de naissance ne peut pas être vide"
+  ],
+  [
+    "出生年月不大于2010-01-01",
+    "La date de naissance ne doit pas être supérieure à 2010-01-01"
+  ],
+  [
+    "联系人不能为空",
+    "Le contact ne peut pas être vide"
+  ],
+  [
+    "提交成功",
+    "Soumission réussie"
+  ],
+  [
+    "单个 true / false",
+    "Vrai / Faux individuel"
+  ],
+  [
+    "带索引、地区选择",
+    "Avec index, sélection de région"
+  ],
+  [
+    "换个分隔符",
+    "Changer le séparateur"
+  ],
+  [
+    "列表高度小一点",
+    "La hauteur de la liste est un peu plus petite"
+  ],
+  [
+    "停止",
+    "Arrêter"
+  ],
+  [
+    "自定义图标",
+    "Icône personnalisée"
+  ],
+  [
+    "只存在一个",
+    "Seul un existe"
+  ],
+  [
+    "不同位置提示",
+    "Indication de position différente"
+  ],
+  [
+    "不同类型提示",
+    "Indication de type différent"
+  ],
+  [
+    "带图标提示",
+    "Indication avec icône"
+  ],
+  [
+    "移除其他已存在的提示",
+    "Supprimer les autres indications existantes"
+  ],
+  [
+    "打开弹窗",
+    "Ouvrir une fenêtre modale"
+  ],
+  [
+    "设置宽度 80%",
+    "Définir la largeur à 80%"
+  ],
+  [
+    "无头",
+    "Sans tête"
+  ],
+  [
+    "左侧",
+    "À gauche"
+  ],
+  [
+    "右侧",
+    "À droite"
+  ],
+  [
+    "隐藏取消按钮",
+    "Masquer le bouton Annuler"
+  ],
+  [
+    "自定义文本",
+    "Texte personnalisé"
+  ],
+  [
+    "关闭前钩子",
+    "Hook avant fermeture"
+  ],
+  [
+    "显示时长",
+    "Durée d'affichage"
+  ],
+  [
+    "确定要删除吗？",
+    "Êtes-vous sûr de vouloir supprimer?"
+  ],
+  [
+    "确定要删除吗？3秒后自动关闭",
+    "Êtes-vous sûr de vouloir supprimer? Fermeture automatique dans 3 secondes"
+  ],
+  [
+    "带标题、描述",
+    "Avec titre, description"
+  ],
+  [
+    "无法点击遮罩关闭",
+    "Impossible de fermer en cliquant sur le masque"
+  ],
+  [
+    "头像上传成功",
+    "Votre avatar a été téléchargé avec succès"
+  ],
+  [
+    "编辑昵称",
+    "Modifier le nom d'utilisateur"
+  ],
+  [
+    "请输入昵称",
+    "Veuillez entrer votre nom d'utilisateur"
+  ],
+  [
+    "请设置2-20个字符，不包括@<>/等无效字符",
+    "Veuillez définir entre 2 et 20 caractères, sans compter les caractères invalides tels que @<>/"
+  ],
+  [
+    "确认",
+    "Confirmer"
+  ],
+  [
+    "昵称长度需在2-20个字符之间",
+    "La longueur du nom d'utilisateur doit être comprise entre 2 et 20 caractères"
+  ],
+  [
+    "昵称不能包含@<>/等特殊字符",
+    "Le nom d'utilisateur ne peut pas contenir de caractères spéciaux tels que @<>/"
+  ],
+  [
+    "编辑简介",
+    "Modifier la description"
+  ],
+  [
+    "简介不能为空",
+    "La description ne peut pas être vide"
+  ],
+  [
+    "提示",
+    "Avertissement"
+  ],
+  [
+    "为提供更好的服务，我们邀请您填写昵称、头像等公开信息",
+    "Pour offrir un meilleur service, nous vous invitons à compléter les informations publiques telles que le nom d'utilisateur et l'avatar"
+  ],
+  [
+    "头像",
+    "Avatar"
+  ],
+  [
+    "昵称",
+    "Nom d'utilisateur"
+  ],
+  [
+    "点击输入昵称",
+    "Cliquez pour entrer votre nom d'utilisateur"
+  ],
+  [
+    "取消",
+    "Annuler"
+  ],
+  [
+    "请上传头像",
+    "Veuillez télécharger un avatar"
+  ],
+  [
+    "登录中",
+    "Connexion en cours"
+  ],
+  [
+    "手机登录",
+    "Connexion mobile"
+  ],
+  [
+    "未注册的手机号登录成功后将自动注册",
+    "Un numéro de téléphone non enregistré deviendra automatiquement enregistré après une connexion réussie"
+  ],
+  [
+    "请输入手机号",
+    "Veuillez entrer votre numéro de téléphone"
   ]
 ]

@@ -7,15 +7,6 @@
 			safe-area-top
 			background-color="transparent"
 		>
-			<view class="flex flex-row items-center w-full flex-1 px-3">
-				<view class="top-icon dark:!bg-surface-700" @tap="toSet">
-					<cl-icon name="settings-line"></cl-icon>
-				</view>
-
-				<view class="top-icon dark:!bg-surface-700" @tap="toTest">
-					<cl-icon name="notification-4-line"></cl-icon>
-				</view>
-			</view>
 		</cl-topbar>
 
 		<view class="p-3">
@@ -43,100 +34,6 @@
 					<cl-text color="info" v-if="!user.isNull()">{{ userInfo?.phone }}</cl-text>
 				</view>
 			</view>
-
-			<cl-row
-				:pt="{
-					className: 'pt-3 pb-6'
-				}"
-			>
-				<cl-col :span="6">
-					<view class="flex flex-col items-center justify-center">
-						<cl-rolling-number
-							:pt="{ className: '!text-xl' }"
-							:value="171"
-						></cl-rolling-number>
-						<cl-text :pt="{ className: 'mt-1 !text-xs' }" color="info">{{
-							t("总点击")
-						}}</cl-text>
-					</view>
-				</cl-col>
-
-				<cl-col :span="6">
-					<view class="flex flex-col items-center justify-center">
-						<cl-rolling-number
-							:pt="{ className: '!text-xl' }"
-							:value="24"
-						></cl-rolling-number>
-						<cl-text :pt="{ className: 'mt-1 !text-xs' }" color="info">{{
-							t("赞")
-						}}</cl-text>
-					</view>
-				</cl-col>
-
-				<cl-col :span="6">
-					<view class="flex flex-col items-center justify-center">
-						<cl-rolling-number
-							:pt="{ className: '!text-xl' }"
-							:value="89"
-						></cl-rolling-number>
-						<cl-text :pt="{ className: 'mt-1 !text-xs' }" color="info">{{
-							t("收藏")
-						}}</cl-text>
-					</view>
-				</cl-col>
-
-				<cl-col :span="6">
-					<view class="flex flex-col items-center justify-center">
-						<cl-rolling-number
-							:pt="{ className: '!text-xl' }"
-							:value="653"
-						></cl-rolling-number>
-						<cl-text :pt="{ className: 'mt-1 !text-xs' }" color="info">{{
-							t("粉丝")
-						}}</cl-text>
-					</view>
-				</cl-col>
-			</cl-row>
-
-			<cl-row :gutter="20" :pt="{ className: 'mb-3' }">
-				<cl-col :span="12">
-					<view class="bg-white dark:!bg-surface-800 p-4 rounded-2xl flex flex-row">
-						<view class="flex flex-col mr-auto">
-							<cl-text
-								ellipsis
-								:pt="{
-									className: '!w-[180rpx]'
-								}"
-								>{{ t("接单模式") }}</cl-text
-							>
-							<cl-text :pt="{ className: '!text-xs mt-1' }" color="info">{{
-								t("已关闭")
-							}}</cl-text>
-						</view>
-
-						<cl-switch></cl-switch>
-					</view>
-				</cl-col>
-
-				<cl-col :span="12">
-					<view class="bg-white dark:!bg-surface-800 p-4 rounded-2xl flex flex-row">
-						<view class="flex flex-col mr-auto">
-							<cl-text
-								ellipsis
-								:pt="{
-									className: '!w-[180rpx]'
-								}"
-								>{{ t("消息通知") }}</cl-text
-							>
-							<cl-text :pt="{ className: '!text-xs mt-1' }" color="info">{{
-								t("已关闭")
-							}}</cl-text>
-						</view>
-
-						<cl-switch></cl-switch>
-					</view>
-				</cl-col>
-			</cl-row>
 
 			<view class="bg-white dark:!bg-surface-800 py-5 rounded-2xl mb-3 h-[160rpx]">
 				<cl-row :pt="{ className: 'overflow-visible' }">
@@ -194,41 +91,6 @@
 					</cl-col>
 				</cl-row>
 			</view>
-
-			<cl-list :pt="{ className: 'mb-3' }">
-				<cl-list-item
-					:label="t('我的钱包')"
-					icon="wallet-line"
-					arrow
-					hoverable
-					@tap="toTest"
-				>
-				</cl-list-item>
-				<cl-list-item
-					:label="t('数据看板')"
-					icon="pie-chart-line"
-					arrow
-					hoverable
-					@tap="toTest"
-				>
-				</cl-list-item>
-				<cl-list-item
-					:label="t('历史记录')"
-					icon="history-line"
-					arrow
-					hoverable
-					@tap="toTest"
-				>
-				</cl-list-item>
-				<cl-list-item
-					:label="t('邀请好友')"
-					icon="share-line"
-					arrow
-					hoverable
-					@tap="toTest"
-				>
-				</cl-list-item>
-			</cl-list>
 
 			<cl-list>
 				<cl-list-item :label="t('设置')" icon="settings-line" arrow hoverable @tap="toSet">
