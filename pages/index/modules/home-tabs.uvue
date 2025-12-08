@@ -1,0 +1,42 @@
+<template>
+	<view>
+		<!-- Tab轨道 -->
+		<view
+			class="flex flex-row bg-background-light dark:bg-background-dark p-2 rounded-full border border-gray-500 dark:border-gray-700"
+		>
+			<view
+				v-for="(item, i) in tabs"
+				:key="i"
+				class="flex-1 text-center px-2 py-2 text-[10px] md:text-[13px] rounded-full transition-all duration-300 ease-in-out min-h-11 flex items-center h-full justify-center text-sm"
+				:class="currentTab === i ? '!bg-primary-500' : ''"
+				@click="currentTab = i"
+			>
+				<cl-text> {{ item.label }}</cl-text>
+			</view>
+		</view>
+
+		<!-- 内容区域 -->
+		<view
+			class="mt-4 p-4 rounded-lg bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700"
+		>
+			22222
+		</view>
+	</view>
+</template>
+
+<script lang="ts" setup>
+import { ref } from "vue";
+
+const tabs = [
+	{ value: "回村里", label: "回村里" },
+	{ value: "去县城", label: "去县城" },
+	{ value: "去天水", label: "去天水" }
+];
+
+const currentTab = ref(0);
+
+// 如果要往父组件抛事件就打开下面两行
+// const emit = defineEmits<{ (e: "change", value: TabValue): void }>();
+</script>
+
+<style lang="scss" scoped></style>

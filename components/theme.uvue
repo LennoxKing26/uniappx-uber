@@ -2,7 +2,7 @@
 	<view class="theme-set !w-8 !h-8" @tap="toggleTheme()">
 		<view class="theme-set__inner" :class="{ 'is-dark': isDark }">
 			<view class="theme-set__icon" v-for="item in list" :key="item">
-				{{ isDark }} <cl-icon :name="item" color="white" size="18px"></cl-icon>
+				<cl-icon :name="item" color="white" size="18px"></cl-icon>
 			</view>
 		</view>
 	</view>
@@ -11,8 +11,6 @@
 <script setup lang="ts">
 import { config } from "@/config";
 import { isDark, toggleTheme } from "@/cool";
-// 状态检查
-console.log(isDark.value, "当前是否为深色模式"); // 当前是否为深色模式
 defineOptions({
 	name: "cl-page-theme"
 });

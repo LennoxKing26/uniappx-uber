@@ -7,6 +7,31 @@
 			safe-area-top
 			background-color="transparent"
 		>
+			<view
+				class="flex flex-row items-center p-3 flex-1 w-full"
+				:class="{
+					'pt-0': isMp()
+				}"
+			>
+				<view
+					class="bg-surface-500 h-8 w-8 rounded-full flex flex-row items-center justify-center"
+					@tap="setSize"
+				>
+					<cl-icon name="font-size" color="white"></cl-icon>
+				</view>
+
+				<view
+					class="bg-primary-500 h-8 w-8 rounded-full flex flex-row items-center justify-center"
+					:class="{
+						'mr-24': isMp()
+					}"
+					@tap="setLocale"
+				>
+					<cl-icon name="translate" color="white"></cl-icon>
+				</view>
+
+				<theme></theme>
+			</view>
 		</cl-topbar>
 
 		<view class="p-3">
@@ -100,17 +125,34 @@
 
 		<!-- 自定义底部导航栏 -->
 		<custom-tabbar></custom-tabbar>
+		<!-- 主题设置 -->
+		<locale-set :ref="refs.set('localeSet')"></locale-set>
+
+		<!-- 字体大小设置 -->
+		<size-set :ref="refs.set('sizeSet')"></size-set>
 	</cl-page>
 </template>
 
 <script setup lang="ts">
-import { router, userInfo, useStore } from "@/cool";
+import { isApp, isMp, userInfo, useStore, useRefs, router } from "@/cool";
 import { t } from "@/locale";
-import { useUi } from "@/uni_modules/cool-ui";
 import CustomTabbar from "@/components/tabbar.uvue";
+import theme from "@/components/theme.uvue";
+import { useUi } from "@/uni_modules/cool-ui";
+import LocaleSet from "@/components/locale-set.uvue";
+import SizeSet from "@/components/size-set.uvue";
 
-const { user } = useStore();
 const ui = useUi();
+const refs = useRefs();
+
+function setLocale() {
+	refs.open("localeSet");
+}
+
+function setSize() {
+	refs.open("sizeSet");
+}
+const { user } = useStore();
 
 function toTest() {
 	ui.showToast({

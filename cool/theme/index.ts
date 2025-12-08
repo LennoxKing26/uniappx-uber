@@ -213,6 +213,7 @@ export const setTheme = (value: Theme) => {
 
 	// #ifdef H5
 	setH5();
+
 	// #endif
 };
 

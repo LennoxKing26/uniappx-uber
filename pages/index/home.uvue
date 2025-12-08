@@ -15,28 +15,29 @@
 					'pt-0': isMp()
 				}"
 			>
-				<view
-					class="bg-surface-500 h-8 w-8 rounded-full flex flex-row items-center justify-center mr-3"
-					@tap="setSize"
-				>
-					<cl-icon name="font-size" color="white"></cl-icon>
-				</view>
-
-				<view
-					class="bg-primary-500 h-8 w-8 rounded-full flex flex-row items-center justify-center"
-					:class="{
-						'mr-24': isMp()
+				<cl-input
+					:pt="{
+						className: 'w-full rounded-2xl min-h-12'
 					}"
-					@tap="setLocale"
+					clearable
+					:placeholder="t('请输入要搜索的地址')"
 				>
-					<cl-icon name="translate" color="white"></cl-icon>
-				</view>
-
-				<cl-button type="primary" @click="toggleTheme()">{{ t("主要按钮") }}</cl-button>
+					<template #append>
+						<cl-button
+							type="primary"
+							size="small"
+							icon="search-line"
+							:pt="{
+								className: 'mr-2'
+							}"
+						></cl-button> </template
+				></cl-input>
 			</view>
 		</cl-topbar>
 
-		<view class="text-text-light dark:text-text-dark"> 8888888888888888888</view>
+		<view class="text-text-light dark:text-text-dark mt-2">
+			<HomeTabs></HomeTabs>
+		</view>
 
 		<!-- 自定义底部导航栏 -->
 		<custom-tabbar></custom-tabbar>
@@ -52,14 +53,12 @@
 <script lang="ts" setup>
 import { isApp, isMp, router, useRefs } from "@/cool";
 import { t } from "@/locale";
-import { computed } from "vue";
 import { useUi } from "@/uni_modules/cool-ui";
-import { config } from "@/config";
 import LocaleSet from "@/components/locale-set.uvue";
 import SizeSet from "@/components/size-set.uvue";
 import CustomTabbar from "@/components/tabbar.uvue";
 import { isDark, toggleTheme, setIsAuto, setTheme } from "@/cool";
-import { $t } from "@/locale";
+import HomeTabs from "./modules/home-tabs.uvue";
 
 // 状态检查
 console.log(isDark.value); // 当前是否为深色模式

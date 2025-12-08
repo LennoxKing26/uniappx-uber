@@ -517,12 +517,17 @@ export default {
 				...getPrimary("emerald-pro"),
 				...getSurface("zinc"),
 
+				background: {
+					light: "#fff",
+					dark: "#27272A"
+				},
+
 				// 文本色，直接复用主题里为 light/dark 校好的那一套
-				text: {
+				primary: {
 					light: getPrimaryTextTokens("emerald-pro", "light").text,
 					dark: getPrimaryTextTokens("emerald-pro", "dark").text
 				},
-				"text-secondary": {
+				secondary: {
 					light: getPrimaryTextTokens("emerald-pro", "light").textSecondary,
 					dark: getPrimaryTextTokens("emerald-pro", "dark").textSecondary
 				}
