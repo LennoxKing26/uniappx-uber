@@ -29,14 +29,14 @@ type Config = {
 
 // 根据环境导出最终配置
 export const config = {
-	name: "Cool Unix",
+	name: "Uber X",
 	version: "1.0.0",
 	locale: "zh",
 	website: "https://cool-js.com",
 	// showDarkButton: isMp() ? false : true,
 	showDarkButton: false,
-	isCustomTabBar: true,
-	backTop: true,
+	isCustomTabBar: false,
+	backTop: false,
 	wx: {
 		debug: false
 	},

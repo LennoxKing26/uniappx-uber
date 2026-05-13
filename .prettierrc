@@ -7,10 +7,15 @@
 	"printWidth": 100,
 	"trailingComma": "none",
 	"plugins": [
+		"prettier-plugin-tailwindcss",
 		{
 			"name": "uts",
-			"parsers": ["typescript"],
-			"vscodeLanguageIds": ["uts"]
+			"parsers": [
+				"typescript"
+			],
+			"vscodeLanguageIds": [
+				"uts"
+			]
 		}
 	],
 	"overrides": [

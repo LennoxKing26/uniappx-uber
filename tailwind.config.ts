@@ -153,8 +153,9 @@ export const PRIMARY_COLOR_PALETTES: PrimaryThemePalette[] = [
 		}
 	},
 	{
-		name: "emerald-pro", // 宝石翡翠绿 —— 首发推荐
+		name: "emerald-pro",
 		palette: {
+			// ☀️ 亮色模式
 			light: {
 				primary: {
 					50: "#ecfdf5",
@@ -162,31 +163,36 @@ export const PRIMARY_COLOR_PALETTES: PrimaryThemePalette[] = [
 					200: "#a7f3d0",
 					300: "#6ee7b7",
 					400: "#34d399",
-					500: "#10b981",
+					500: "#10b981", // 标准翡翠绿
 					600: "#059669",
 					700: "#047857",
 					800: "#065f46",
 					900: "#064e3b",
 					950: "#022c22"
 				},
-				text: "#111827",
+				text: "#10b981",
 				textSecondary: "#6B7280"
 			},
+
+			// 🌙 暗色模式 (已针对 #27272A 背景优化)
 			dark: {
 				primary: {
-					50: "#ecfdf5",
-					100: "#d1fae5",
-					200: "#a7f3d0",
-					300: "#6ee7b7",
-					400: "#34d399",
-					500: "#10b981",
-					600: "#059669",
-					700: "#047857",
-					800: "#065f46",
-					900: "#064e3b",
-					950: "#022c22"
+					50: "#064e3b",
+					100: "#065f46",
+					200: "#047857",
+					300: "#059669",
+					// [调整] 使用亮色的400作为暗色的500，在深灰背景下更通透
+					400: "#6ee7b7",
+					500: "#34d399",
+					600: "#10b981",
+					700: "#a7f3d0",
+					800: "#d1fae5",
+					900: "#ecfdf5",
+					950: "#f0fdf4"
 				},
-				text: "#F1F5F9",
+				// [调整] 针对 #27272A 背景，纯白太刺眼，使用 #F9FAFB
+				text: "#34d399",
+				// [调整] 针对 #27272A 背景，提升了灰色的明度确保可读性
 				textSecondary: "#9CA3AF"
 			}
 		}
@@ -473,24 +479,6 @@ function getPrimary(name: primaryColor, mode: ThemeMode = "light"): Record<strin
 }
 
 /**
- * 获取指定主色在当前模式下的文本色
- */
-function getPrimaryTextTokens(name: primaryColor, mode: ThemeMode = "light") {
-	const color = PRIMARY_COLOR_PALETTES.find((c) => c.name === name);
-	if (!color) {
-		return {
-			text: "#111827",
-			textSecondary: "#6B7280"
-		};
-	}
-	const palette = color.palette[mode];
-	return {
-		text: palette.text,
-		textSecondary: palette.textSecondary
-	};
-}
-
-/**
  * 获取指定表面色调色板
  * @param name 表面色名称
  * @returns 以 surface-开头的色值对象，0为 surface
@@ -519,17 +507,61 @@ export default {
 
 				background: {
 					light: "#fff",
-					dark: "#27272A"
+					dark: "#212121"
+				},
+				text: {
+					light: "#000",
+					dark: "#fff"
+				},
+				// ✅ 成功状态：偏深绿色，避免和主色冲突
+				success: {
+					DEFAULT: "#1DA674",
+					light: "#1DA674",
+					dark: "#117552",
+					50: "#E7F8F1",
+					100: "#C7F0DF",
+					200: "#A1E6C9",
+					300: "#71D3B0",
+					400: "#44C59B",
+					500: "#1DA674",
+					600: "#158D62",
+					700: "#117552",
+					800: "#0E5C42",
+					900: "#0B4935"
 				},
 
-				// 文本色，直接复用主题里为 light/dark 校好的那一套
-				primary: {
-					light: getPrimaryTextTokens("emerald-pro", "light").text,
-					dark: getPrimaryTextTokens("emerald-pro", "dark").text
+				// ✅ 警告状态：亮黄橙色，亲和易读
+				warning: {
+					DEFAULT: "#F59E0B",
+					light: "#F59E0B",
+					dark: "#B45309",
+					50: "#FFFAEB",
+					100: "#FFF3C7",
+					200: "#FDE68A",
+					300: "#FCD34D",
+					400: "#FBBF24",
+					500: "#F59E0B",
+					600: "#D97706",
+					700: "#B45309",
+					800: "#92400E",
+					900: "#78350F"
 				},
-				secondary: {
-					light: getPrimaryTextTokens("emerald-pro", "light").textSecondary,
-					dark: getPrimaryTextTokens("emerald-pro", "dark").textSecondary
+
+				// ✅ 错误状态：经典错误红，无需调整
+				error: {
+					DEFAULT: "#EF4444",
+					light: "#EF4444",
+					dark: "#B91C1C",
+					50: "#FEF2F2",
+					100: "#FEE2E2",
+					200: "#FECACA",
+					300: "#FCA5A5",
+					400: "#F87171",
+					500: "#EF4444",
+					600: "#DC2626",
+					700: "#B91C1C",
+					800: "#991B1B",
+					900: "#7F1D1D"
 				}
 			},
 			fontSize: {

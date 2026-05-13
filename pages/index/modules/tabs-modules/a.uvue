@@ -1,0 +1,139 @@
+<template>
+	<cl-row :gutter="36">
+		<cl-col
+			:span="24"
+			v-for="(item, index) in list"
+			:key="index"
+			:pt="{
+				className: 'mb-5'
+			}"
+		>
+			<view
+				class="relative flex min-h-32 flex-col justify-between overflow-hidden rounded-[28px] bg-white p-4 transition-all active:scale-95 dark:bg-[#27272A]"
+			>
+				<!-- 上面的信息 -->
+				<view class="mb-3 flex flex-row items-center">
+					<!-- 定位图标 -->
+					<cl-icon name="icon-dingwei" class="!text-primary-500" :size="45"></cl-icon>
+					<text class="mb-1 ml-2 text-2xl font-bold text-gray-800 dark:text-gray-100">{{
+						item.name
+					}}</text>
+				</view>
+				<text class="mb-3 text-sm text-gray-400">{{ item.time }}</text>
+
+				<!-- 价格司机人数 -->
+				<view class="z-10 mt-5 flex flex-row items-end justify-between">
+					<cl-text
+						type="amount"
+						:value="item.price"
+						class="!text-[26px] !font-bold !text-primary-500"
+					></cl-text>
+
+					<view
+						:class="item.hasDriver ? 'bg-primary-400' : 'bg-error-500'"
+						class="flex flex-row items-center rounded-[14px] px-3 py-[6px]"
+					>
+						<!-- 车辆图标 -->
+						<cl-icon name="icon-cheliang-" class="!text-white" :size="32"></cl-icon>
+						<text class="ml-1 text-base !font-bold text-white">
+							{{ item.driver }}司机可用</text
+						>
+					</view>
+				</view>
+			</view>
+		</cl-col>
+	</cl-row>
+</template>
+
+<script lang="ts" setup>
+import { ref } from "vue";
+type ItemType = {
+	name: string;
+	time: string;
+	driver: string;
+	price: number;
+	hasDriver: boolean;
+};
+// 模拟数据
+const list = ref<ItemType[]>([
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "88",
+		price: 10,
+		hasDriver: true
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "0",
+		price: 10,
+		hasDriver: true
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "11",
+		price: 10,
+		hasDriver: true
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "8",
+		price: 10,
+		hasDriver: true
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "22",
+		price: 10,
+		hasDriver: true
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "0",
+		price: 10,
+		hasDriver: false
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "0",
+		price: 10,
+		hasDriver: false
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "0",
+		price: 10,
+		hasDriver: false
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "0",
+		price: 10,
+		hasDriver: false
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "0",
+		price: 10,
+		hasDriver: false
+	},
+	{
+		name: "小石村",
+		time: "全程约 15 分钟到达",
+		driver: "0",
+		price: 10,
+		hasDriver: false
+	}
+]);
+</script>
+
+<style lang="scss" scoped></style>

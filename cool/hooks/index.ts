@@ -4,3 +4,4 @@ export * from "./pager";
 export * from "./parent";
 export * from "./refs";
 export * from "./wx";
+export * from "./use-loading";

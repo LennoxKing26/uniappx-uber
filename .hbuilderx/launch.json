@@ -8,7 +8,7 @@
         {
             "customPlaygroundType" : "local",
             "localRepoPath" : "C:/Users/28639/Desktop/Uber-X/cool-unix",
-            "packageName" : "cloud.deeplink",
+            "packageName" : "com.chinamworld.main",
             "playground" : "custom",
             "type" : "uni-app:app-android"
         }

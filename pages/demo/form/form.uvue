@@ -33,7 +33,7 @@
 
 					<cl-form-item :label="t('动态验证')" required prop="contacts">
 						<view
-							class="contacts border border-solid border-surface-200 rounded-xl p-3 dark:!border-surface-700"
+							class="contacts rounded-xl border border-solid border-surface-200 p-3 dark:!border-surface-700"
 						>
 							<cl-form-item
 								v-for="(item, index) in formData.contacts"
@@ -118,10 +118,6 @@
 						<cl-select v-model="formData.gender" :options="genderOptions"></cl-select>
 					</cl-form-item>
 
-					<cl-form-item :label="t('所在地区')" prop="pca" required>
-						<cl-cascader v-model="formData.pca" :options="pcaOptions"></cl-cascader>
-					</cl-form-item>
-
 					<cl-form-item :label="t('出生年月')" prop="birthday" required>
 						<cl-select-date v-model="formData.birthday" type="date"></cl-select-date>
 					</cl-form-item>
@@ -174,7 +170,6 @@ import {
 	type ClFormRule,
 	type ClSelectOption
 } from "@/uni_modules/cool-ui";
-import pca from "@/data/pca.json";
 import { t } from "@/locale";
 import { dayUts } from "@/cool";
 
@@ -221,9 +216,6 @@ const tagsOptions = [
 	}
 ] as ClSelectOption[];
 
-// 地区选项
-const pcaOptions = useCascader(pca);
-
 type Contact = {
 	phone: string;
 };
@@ -237,7 +229,6 @@ type FormData = {
 	weight: number;
 	gender: number;
 	description: string;
-	pca: string[];
 	tags: number[];
 	birthday: string;
 	isPublic: boolean;
@@ -253,7 +244,6 @@ const formData = ref<FormData>({
 	weight: 70,
 	gender: 0,
 	description: "",
-	pca: [],
 	tags: [1, 2],
 	birthday: "",
 	isPublic: false,
@@ -298,7 +288,6 @@ const rules = new Map<string, ClFormRule[]>([
 		]
 	],
 	["gender", [{ required: true, message: t("性别不能为空") }]],
-	["pca", [{ required: true, message: t("所在地区不能为空") }]],
 	[
 		"birthday",
 		[
@@ -337,7 +326,6 @@ function reset() {
 	formData.value.weight = 70;
 	formData.value.gender = 0;
 	formData.value.description = "";
-	formData.value.pca = [];
 	formData.value.tags = [];
 	formData.value.birthday = "";
 	formData.value.isPublic = false;

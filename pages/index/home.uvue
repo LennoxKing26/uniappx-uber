@@ -10,34 +10,22 @@
 			}"
 		>
 			<view
-				class="flex flex-row items-center p-3 flex-1 w-full"
+				class="flex w-full flex-1 flex-row items-center p-4"
 				:class="{
 					'pt-0': isMp()
 				}"
 			>
-				<cl-input
+				<cl-text
 					:pt="{
-						className: 'w-full rounded-2xl min-h-12'
+						className: 'text-3xl font-bold'
 					}"
-					clearable
-					:placeholder="t('请输入要搜索的地址')"
+					>你好，准备出发？</cl-text
 				>
-					<template #append>
-						<cl-button
-							type="primary"
-							size="small"
-							icon="search-line"
-							:pt="{
-								className: 'mr-2'
-							}"
-						></cl-button> </template
-				></cl-input>
 			</view>
 		</cl-topbar>
 
-		<view class="text-text-light dark:text-text-dark mt-2">
-			<HomeTabs></HomeTabs>
-		</view>
+		<!-- 首页 -->
+		<HomeTabs></HomeTabs>
 
 		<!-- 自定义底部导航栏 -->
 		<custom-tabbar></custom-tabbar>
@@ -51,42 +39,16 @@
 </template>
 
 <script lang="ts" setup>
+import { ref } from "vue";
 import { isApp, isMp, router, useRefs } from "@/cool";
-import { t } from "@/locale";
 import { useUi } from "@/uni_modules/cool-ui";
 import LocaleSet from "@/components/locale-set.uvue";
 import SizeSet from "@/components/size-set.uvue";
 import CustomTabbar from "@/components/tabbar.uvue";
-import { isDark, toggleTheme, setIsAuto, setTheme } from "@/cool";
 import HomeTabs from "./modules/home-tabs.uvue";
-
-// 状态检查
-console.log(isDark.value); // 当前是否为深色模式
 
 const ui = useUi();
 const refs = useRefs();
-
-function setLocale() {
-	refs.open("localeSet");
-}
-
-function setSize() {
-	refs.open("sizeSet");
-}
 </script>
 
-<style lang="scss" scoped>
-.group {
-	@apply mb-10;
-
-	.list {
-		.item {
-			@apply flex flex-col items-center;
-			@apply rounded-xl bg-white px-2;
-			height: 140rpx;
-			margin-bottom: 10rpx;
-			padding-top: 36rpx;
-		}
-	}
-}
-</style>
+<style lang="scss" scoped></style>

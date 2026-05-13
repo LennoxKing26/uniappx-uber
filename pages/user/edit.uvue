@@ -1,11 +1,11 @@
 <template>
 	<cl-page>
 		<view class="p-3">
-			<view class="flex flex-col justify-center items-center py-10 mb-3">
+			<view class="mb-3 flex flex-col items-center justify-center py-10">
 				<view class="relative overflow-visible">
 					<!-- #ifdef MP-WEIXIN -->
 					<button
-						class="absolute top-0 left-0 w-full h-full opacity-0 z-10"
+						class="absolute left-0 top-0 z-10 h-full w-full opacity-0"
 						open-type="chooseAvatar"
 						@chooseavatar="uploadAvatar"
 					></button>
@@ -20,7 +20,7 @@
 					</cl-avatar>
 
 					<view
-						class="flex flex-col justify-center items-center absolute bottom-0 right-[-6rpx] bg-black rounded-full p-1 border border-solid border-white"
+						class="absolute bottom-0 right-[-6rpx] flex flex-col items-center justify-center rounded-full border border-solid border-white bg-black p-1"
 					>
 						<cl-icon name="edit-line" color="white" :size="24"></cl-icon>
 					</view>
@@ -114,14 +114,6 @@
 				:show-trigger="false"
 				@change="onBirthdayChange"
 			></cl-select-date>
-
-			<cl-cascader
-				:title="t('选择所在的地区')"
-				:ref="refs.set('region')"
-				:options="regionOptions"
-				:show-trigger="false"
-				@change="onRegionChange"
-			></cl-cascader>
 		</view>
 	</cl-page>
 </template>
@@ -131,7 +123,6 @@ import { dayUts, router, upload, useRefs, useStore, type Response, userInfo } fr
 import { t } from "@/locale";
 import { useCascader, useUi, type ClSelectOption } from "@/uni_modules/cool-ui";
 import { computed, ref } from "vue";
-import pca from "@/data/pca.json";
 
 const { user } = useStore();
 const ui = useUi();
@@ -182,9 +173,6 @@ function onBirthdayChange(val: string) {
 		message: t("生日设置成功")
 	});
 }
-
-// 地区选项
-const regionOptions = useCascader(pca);
 
 // 地区文本
 const regionText = computed(() => {

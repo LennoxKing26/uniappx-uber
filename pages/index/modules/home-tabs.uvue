@@ -1,42 +1,71 @@
 <template>
-	<view>
-		<!-- Tab轨道 -->
-		<view
-			class="flex flex-row bg-background-light dark:bg-background-dark p-2 rounded-full border border-gray-500 dark:border-gray-700"
-		>
-			<view
-				v-for="(item, i) in tabs"
-				:key="i"
-				class="flex-1 text-center px-2 py-2 text-[10px] md:text-[13px] rounded-full transition-all duration-300 ease-in-out min-h-11 flex items-center h-full justify-center text-sm"
-				:class="currentTab === i ? '!bg-primary-500' : ''"
-				@click="currentTab = i"
+	<view class="mt-3 px-3">
+		<cl-row>
+			<cl-col
+				:span="24"
+				:pt="{
+					className: 'mb-5'
+				}"
 			>
-				<cl-text> {{ item.label }}</cl-text>
-			</view>
-		</view>
-
-		<!-- 内容区域 -->
-		<view
-			class="mt-4 p-4 rounded-lg bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700"
-		>
-			22222
-		</view>
+				<cl-input
+					v-model="searchStr"
+					clearable
+					:pt="{
+						className: 'w-full !rounded-3xl min-h-[51px] !border-0'
+					}"
+					:placeholder="t('请输入要搜索的地址')"
+				>
+				</cl-input>
+			</cl-col>
+			<cl-col
+				:span="24"
+				:pt="{
+					className: 'mb-5'
+				}"
+			>
+				<!-- Tab轨道 -->
+				<view
+					class="flex flex-row rounded-full border border-gray-500 bg-background-light p-2 dark:border-gray-700 dark:bg-background-dark"
+				>
+					<view
+						v-for="(item, i) in tabs"
+						:key="i"
+						class="flex h-full min-h-11 flex-1 items-center justify-center rounded-full px-2 py-2 transition-all duration-300 ease-in-out"
+						:class="currentTab === i ? '!bg-primary-500' : ''"
+						@click="currentTab = i"
+					>
+						<cl-text class="!font-bold" :class="currentTab === i ? '!text-white' : ''">
+							{{ item.label }}</cl-text
+						>
+					</view>
+				</view>
+			</cl-col>
+			<cl-col :span="24"
+				><!-- 内容区域 -->
+				<view class="relative z-0">
+					<component :is="tabs[currentTab].c"></component>
+				</view>
+			</cl-col>
+		</cl-row>
 	</view>
 </template>
 
 <script lang="ts" setup>
 import { ref } from "vue";
+import { t } from "@/locale";
+import a from "./tabs-modules/a.uvue";
+import b from "./tabs-modules/b.uvue";
+import c from "./tabs-modules/c.uvue";
+
+const searchStr = ref("");
 
 const tabs = [
-	{ value: "回村里", label: "回村里" },
-	{ value: "去县城", label: "去县城" },
-	{ value: "去天水", label: "去天水" }
+	{ value: "回村里", label: "回村里", c: a },
+	{ value: "去县城", label: "去县城", c: b },
+	{ value: "去天水", label: "去天水", c: c }
 ];
 
 const currentTab = ref(0);
-
-// 如果要往父组件抛事件就打开下面两行
-// const emit = defineEmits<{ (e: "change", value: TabValue): void }>();
 </script>
 
 <style lang="scss" scoped></style>

@@ -1,0 +1,223 @@
+<template>
+	<cl-page>
+		<view class="p-3 pt-6">
+			<cl-form
+				v-model="formData"
+				ref="formRef"
+				:rules="rules"
+				:disabled="saving"
+				label-position="top"
+			>
+				<cl-form-item label="手机号或邮箱" prop="phoneNumber" required>
+					<cl-input
+						v-model="formData.phoneNumber"
+						placeholder="请输入手机号码或邮箱"
+						clearable
+						:pt="{
+							className: 'w-full !rounded-3xl min-h-[48px] '
+						}"
+					></cl-input>
+				</cl-form-item>
+
+				<cl-form-item label="密码" prop="pwd" required>
+					<cl-input
+						v-model="formData.pwd"
+						placeholder="密码必须包含大小写字母，且长度大于6位"
+						clearable
+						password
+						:pt="{
+							className: 'w-full !rounded-3xl min-h-[48px] '
+						}"
+					></cl-input>
+				</cl-form-item>
+
+				<cl-form-item>
+					<cl-button
+						:disabled="formData.phoneNumber !== '' ? false : true"
+						type="primary"
+						:pt="{
+							className: 'w-full !rounded-3xl min-h-[38px] '
+						}"
+						@click="submit"
+						:loading="loading"
+						>下一步</cl-button
+					>
+				</cl-form-item>
+
+				<!-- <cl-form-item>
+					<view class="flex flex-row items-center justify-center">
+						<cl-text class="text-surface-400">或使用其他方式</cl-text>
+					</view>
+				</cl-form-item>
+
+				<cl-form-item>
+					<cl-button
+						type="info"
+						:pt="{
+							className: 'w-full !rounded-3xl min-h-[38px]'
+						}"
+						icon="icon-weixin"
+					>
+						微信</cl-button
+					>
+				</cl-form-item>
+
+				<cl-form-item>
+					<cl-button
+						type="info"
+						:pt="{
+							className: 'w-full !rounded-3xl min-h-[38px]'
+						}"
+						icon="icon-QQ"
+						>QQ</cl-button
+					>
+				</cl-form-item> -->
+
+				<cl-form-item>
+					<view class="flex flex-row items-center justify-center">
+						<cl-text>未注册的账号会自动注册</cl-text>
+					</view>
+				</cl-form-item>
+			</cl-form>
+		</view>
+	</cl-page>
+</template>
+
+<script lang="ts" setup>
+import { computed, ref, type Ref } from "vue";
+import { useForm, useUi, type ClFormRule } from "@/uni_modules/cool-ui";
+import { t } from "@/locale";
+import { isDark, parse, router, useStore, type Token } from "@/cool";
+import { useLoading } from "@/cool/hooks";
+
+const ui = useUi();
+const { user } = useStore();
+const { formRef, validate, clearValidate } = useForm();
+const { loading, startLoading, endLoading } = useLoading();
+
+// 自定义表单数据类型
+type FormData = {
+	phoneNumber: string;
+	pwd: string;
+};
+
+// 表单数据
+const formData = ref<FormData>({
+	phoneNumber: "19560562334",
+	pwd: "Xl997522"
+}) as Ref<FormData>;
+
+// 表单验证规则
+const rules = new Map<string, ClFormRule[]>([
+	[
+		"phoneNumber",
+		[
+			{ required: true, message: t("请输入手机号或邮箱") },
+			{
+				// 🐛 终极修复点 1：显式声明为 any | null，完美匹配底层 Any? 预期
+				validator(value: any | null) {
+					// 防御性判断：如果底层真的传了 null 或空串过来，直接报错
+					if (value == null || value === "") {
+						return t("请输入手机号或邮箱");
+					}
+
+					// 🐛 修复点 2：确认有值后，再安全地断言为 string
+					const val = value as string;
+
+					const phoneRegex = /^1[3-9]\d{9}$/;
+					const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+					if (val.includes("@")) {
+						if (!emailRegex.test(val)) {
+							return t("邮箱格式不正确");
+						}
+					} else {
+						if (!phoneRegex.test(val)) {
+							return t("手机号格式不正确");
+						}
+					}
+
+					return true;
+				}
+			}
+		]
+	],
+	[
+		"pwd",
+		[
+			{ required: true, message: t("请输入密码") },
+			{
+				pattern: /^(?=.*[a-z])(?=.*[A-Z]).{7,}$/,
+				message: t("密码必须包含大小写字母，且长度大于6位")
+			}
+		]
+	]
+]);
+// 是否保存中
+const saving = ref(false);
+
+// 提交表单
+function submit() {
+	// 1. 去掉这里的 async，让它变成普通的同步回调，满足 Unit 返回值要求
+	validate((valid, errors) => {
+		if (valid) {
+			// 2. 在内部定义一个单独的异步函数，用来处理你的 await 逻辑
+			const doSubmit = async () => {
+				startLoading();
+				// 模拟异步请求（实际开发中这里换成 await http.post...）
+				await new Promise((resolve) => {
+					setTimeout(() => {
+						resolve(true);
+					}, 3000);
+				});
+
+				// 1. 设置模拟 Token (这步会存入 storage)
+				user.setToken(
+					parse<Token>({
+						token: "mock_token_888",
+						expire: 7200,
+						refreshToken: "mock_refresh_token_999",
+						refreshExpire: 604800
+					})!
+				);
+
+				// 2. 关键：手动设置模拟的用户信息
+				// 在真实环境下这步由 user.get() 完成，但模拟时我们要手动注入
+				// 2. 关键：手动设置模拟的用户信息
+				// 必须提供 UserInfo 中所有非可选（无 ?）的字段，且类型必须严格对应！
+				user.set({
+					unionid: "用户唯一id", // 用户唯一id
+					id: 111, // 用户id
+					nickName: "昵称", // 昵称
+					avatarUrl: "https://qiniu-web-assets.dcloud.net.cn/unidoc/zh/unicloudlogo.png", // 头像
+					phone: "19560562334", // 手机号
+					gender: 1, // 性别
+					status: 1, // 状态
+					description: "用户描述", // 描述
+					loginType: 1, // 登录类型
+					province: "省份", // 省份
+					city: "城市", // 城市
+					district: "区县", // 区县
+					birthday: "生日", // 生日
+					createTime: "创建时间", // 创建时间
+					updateTime: "更新时间" // 更新时间
+				});
+
+				endLoading();
+				router.nextLogin();
+				ui.showToast({
+					message: t("提交成功"),
+					icon: "check-line"
+				});
+			};
+
+			// 3. 调用并执行这个异步函数
+			doSubmit();
+		} else {
+			ui.showToast({
+				message: errors[0].message
+			});
+		}
+	});
+}
+</script>

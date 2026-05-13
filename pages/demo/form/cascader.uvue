@@ -5,10 +5,6 @@
 				<cl-cascader v-model="form.cascader1" :options="options"></cl-cascader>
 			</demo-item>
 
-			<demo-item :label="t('带索引、地区选择')">
-				<cl-cascader v-model="form.cascader2" :options="options2"></cl-cascader>
-			</demo-item>
-
 			<demo-item :label="t('自定义')">
 				<cl-cascader
 					v-model="form.cascader3"
@@ -46,7 +42,6 @@ import { reactive, ref } from "vue";
 import DemoItem from "../components/item.uvue";
 import { useCascader, type ClCascaderOption } from "@/uni_modules/cool-ui";
 import { t } from "@/locale";
-import pca from "@/data/pca.json";
 
 type Form = {
 	cascader1: string[];
@@ -504,6 +499,4 @@ const options = ref<ClCascaderOption[]>([
 		]
 	}
 ]);
-
-const options2 = useCascader(pca);
 </script>

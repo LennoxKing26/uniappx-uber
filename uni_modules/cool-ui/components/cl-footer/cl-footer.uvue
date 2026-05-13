@@ -3,13 +3,8 @@
 
 	<view class="cl-footer-wrapper" :class="[pt.wrapper?.className]">
 		<view
-			class="cl-footer"
-			:class="[
-				{
-					'is-dark': isDark
-				},
-				pt.className
-			]"
+			class="cl-footer !bg-[#fff] dark:!bg-[#212121]"
+			:class="[pt.className]"
 			v-if="visible"
 		>
 			<view class="cl-footer__content" :class="[pt.content?.className]">
@@ -106,15 +101,11 @@ onMounted(() => {
 
 <style lang="scss" scoped>
 .cl-footer {
-	@apply bg-white overflow-visible;
+	@apply overflow-visible;
 	padding-bottom: env(safe-area-inset-bottom);
 
-	&.is-dark {
-		@apply bg-surface-900;
-	}
-
 	&__content {
-		@apply px-3 py-3 overflow-visible;
+		@apply overflow-visible px-3;
 	}
 
 	&-wrapper {

@@ -411,7 +411,7 @@ defineExpose({
 	}
 
 	&__icon {
-		@apply flex items-center justify-center h-full;
+		@apply flex h-full items-center justify-center;
 		padding-left: 20rpx;
 	}
 

@@ -1,7 +1,7 @@
 <template>
 	<cl-page>
 		<view class="p-3">
-			<view class="p-4 bg-white rounded-2xl dark:!bg-surface-800 mb-3">
+			<view class="mb-3 rounded-2xl bg-white p-4 dark:!bg-surface-800">
 				<cl-form ref="formRef" v-model="formData" :rules="rules" :disabled="saving">
 					<cl-form-item :label="t('收货人')" prop="contact" required>
 						<cl-input
@@ -17,15 +17,6 @@
 							:maxlength="11"
 							type="number"
 						></cl-input>
-					</cl-form-item>
-
-					<cl-form-item :label="t('地区')" prop="province" required>
-						<cl-cascader
-							v-model="regions"
-							:placeholder="t('选择省市区')"
-							:options="pcaOptions"
-							@change="onRegionsChange"
-						></cl-cascader>
 					</cl-form-item>
 
 					<cl-form-item :label="t('详细地址')" prop="address" required>
@@ -55,7 +46,6 @@ import { router, isEmpty, type Response, request, parse } from "@/cool";
 import { t } from "@/locale";
 import { useCascader, useForm, useUi, type ClFormRule } from "@/uni_modules/cool-ui";
 import { type Ref, ref } from "vue";
-import pca from "@/data/pca.json";
 import type { UserAddress } from "../types";
 
 const props = defineProps({
@@ -68,9 +58,6 @@ const props = defineProps({
 const ui = useUi();
 
 const { formRef, validate } = useForm();
-
-// 省市区级联选项数据
-const pcaOptions = useCascader(pca);
 
 // 地区选择的值，格式为 [省, 市, 区]
 const regions = ref<string[]>([]);

@@ -548,15 +548,15 @@ function onTouchCancel() {
 }
 
 .cl-button {
-	@apply flex flex-row items-center justify-center relative box-border;
-	@apply border border-transparent border-solid;
+	@apply relative box-border flex flex-row items-center justify-center;
+	@apply border border-solid border-transparent;
 	overflow: visible;
 	transition-duration: 0.3s;
 	transition-property: background-color, border-color, opacity;
 
 	&__clicker {
-		@apply absolute p-0 m-0;
-		@apply w-full h-full;
+		@apply absolute m-0 p-0;
+		@apply h-full w-full;
 		@apply opacity-0;
 		@apply z-10;
 	}
@@ -605,7 +605,19 @@ function onTouchCancel() {
 	}
 
 	&--info {
-		@include button-type("surface");
+		@apply bg-surface-300 text-surface-600;
+
+		&.cl-button--hover {
+			@apply bg-surface-400;
+		}
+
+		&.is-dark {
+			@apply bg-surface-800 text-surface-300;
+
+			&.cl-button--hover {
+				@apply bg-surface-700;
+			}
+		}
 	}
 
 	&--success {
