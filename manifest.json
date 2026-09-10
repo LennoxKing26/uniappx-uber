@@ -1,95 +1,96 @@
 {
-	"name": "cool-unix",
-	"appid": "__UNI__CF9BB88",
-	"description": "完全开源、永久免费、上手容易、效率极高的开发脚手架",
-	"versionName": "1.0.1",
-	"versionCode": "106",
-	"uni-app-x": {},
-	"quickapp": {},
-	"mp-weixin": {
-		"darkmode": true,
-		"appid": "wxdebc4de0b5584ca4",
-		"setting": {
-			"urlCheck": false,
-			"es6": true
-		},
-		"usingComponents": true
-	},
-	"mp-alipay": {
-		"usingComponents": true
-	},
-	"mp-baidu": {
-		"usingComponents": true
-	},
-	"mp-toutiao": {
-		"usingComponents": true
-	},
-	"uniStatistics": {
-		"enable": false
-	},
-	"vueVersion": "3",
-	"app": {
-		"distribute": {
-			"icons": {
-				"android": {
-					"hdpi": "",
-					"xhdpi": "",
-					"xxhdpi": "",
-					"xxxhdpi": ""
-				}
-			}
-		}
-	},
-	"web": {
-		"darkmode": true,
-		"router": {
-			"mode": "",
-			"base": "./"
-		},
-		"title": "cool-unix"
-	},
-	"app-harmony": {
-		"distribute": {
-			"bundleName": "com.cool.unix",
-			"signingConfigs": {
-				"default": {
-					"certpath": "/Users/icssoa/Library/Application Support/HBuilder X/extensions/launcher/agc-certs/1749115146522.cer",
-					"keyAlias": "debugKey",
-					"keyPassword": "0000001B0CD2170B509D76F6435F878B7ED2FE2E3EA6E7454E26523487B093238D4F7C8B7033D30DE80163",
-					"profile": "/Users/icssoa/Library/Application Support/HBuilder X/extensions/launcher/agc-certs/1749115146522.p7b",
-					"signAlg": "SHA256withECDSA",
-					"storeFile": "/Users/icssoa/Library/Application Support/HBuilder X/extensions/launcher/agc-certs/1749115146522.p12",
-					"storePassword": "0000001B0CD2170B509D76F6435F878B7ED2FE2E3EA6E7454E26523487B093238D4F7C8B7033D30DE80163"
-				}
-			},
-			"icons": {
-				"foreground": "static/logo2.png",
-				"background": "static/logo2.png"
-			}
-		}
-	},
-	"app-android": {
-		"distribute": {
-			"modules": {},
-			"icons": {
-				"hdpi": "docs/logo.png",
-				"xhdpi": "docs/logo.png",
-				"xxhdpi": "docs/logo.png",
-				"xxxhdpi": "docs/logo.png"
-			},
-			"splashScreens": {
-				"default": {}
-			},
-			"permissions": ""
-		}
-	},
-	"app-ios": {
-		"distribute": {
-			"modules": {},
-			"icons": {
-				"appstore": "docs/logo.png"
-			},
-			"splashScreens": {}
-		}
-	}
+    "name" : "cool-unix",
+    "appid" : "__UNI__CF9BB88",
+    "description" : "完全开源、永久免费、上手容易、效率极高的开发脚手架",
+    "versionName" : "1.0.1",
+    "versionCode" : "106",
+    "uni-app-x" : {},
+    "quickapp" : {},
+    "mp-weixin" : {
+        "darkmode" : true,
+        "appid" : "wxdebc4de0b5584ca4",
+        "setting" : {
+            "urlCheck" : false,
+            "es6" : true
+        },
+        "usingComponents" : true
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "vueVersion" : "3",
+    "app" : {
+        "distribute" : {
+            "icons" : {
+                "android" : {
+                    "hdpi" : "",
+                    "xhdpi" : "",
+                    "xxhdpi" : "",
+                    "xxxhdpi" : ""
+                }
+            }
+        }
+    },
+    "web" : {
+        "darkmode" : true,
+        "router" : {
+            "mode" : "",
+            "base" : "./"
+        },
+        "title" : "cool-unix"
+    },
+    "app-harmony" : {
+        "distribute" : {
+            "bundleName" : "com.aviation.cockpit.aerosync.companion",
+            "signingConfigs" : {
+                "default" : {
+                    "certpath" : "c:\\Users\\28639\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1782891858198.cer",
+                    "keyAlias" : "debugKey",
+                    "keyPassword" : "0000001A579311C0AA910D67E06BDE9CC881001291C95FEEC82FA76F6E7BC6E5130C331B0FF9A27B2DDA",
+                    "profile" : "c:\\Users\\28639\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1782891858198.p7b",
+                    "signAlg" : "SHA256withECDSA",
+                    "storeFile" : "c:\\Users\\28639\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1782891858198.p12",
+                    "storePassword" : "0000001A579311C0AA910D67E06BDE9CC881001291C95FEEC82FA76F6E7BC6E5130C331B0FF9A27B2DDA"
+                }
+            },
+            "icons" : {
+                "foreground" : "static/logo2.png",
+                "background" : "static/logo2.png"
+            },
+            "deviceTypes" : [ "tablet" ]
+        }
+    },
+    "app-android" : {
+        "distribute" : {
+            "modules" : {},
+            "icons" : {
+                "hdpi" : "docs/logo.png",
+                "xhdpi" : "docs/logo.png",
+                "xxhdpi" : "docs/logo.png",
+                "xxxhdpi" : "docs/logo.png"
+            },
+            "splashScreens" : {
+                "default" : {}
+            },
+            "permissions" : ""
+        }
+    },
+    "app-ios" : {
+        "distribute" : {
+            "modules" : {},
+            "icons" : {
+                "appstore" : "docs/logo.png"
+            },
+            "splashScreens" : {}
+        }
+    }
 }
